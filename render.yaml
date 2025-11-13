@@ -14,7 +14,5 @@ services:
         sync: false  # Set this manually in Render dashboard
       - key: OPENAI_API_KEY
         sync: false  # Set this manually in Render dashboard
-    disk:
-      name: data
-      mountPath: /opt/render/project/src
-      sizeGB: 1
+    # Note: Persistent disk requires paid plan ($7/month)
+    # Database will reset on each deployment on free tier
