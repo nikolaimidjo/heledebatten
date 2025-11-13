@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fred i Gaza - Debatt</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Norske Debatter</h1>
+        <p>Følg med på aktuelle debatter i norske medier</p>
+    </header>
+
+    <div class="container">
+        <a href="index.html" class="back-button">← Tilbake til oversikt</a>
+
+        <div class="debate-header">
+            <h2>Fred i Gaza</h2>
+            <p>Norske stemmer om konflikten og fredsarbeid</p>
+        </div>
+
+        <!-- Søkeboks -->
+        <div class="search-section">
+            <input type="text" id="searchInput" class="search-box" placeholder="Søk etter artikler...">
+        </div>
+
+        <!-- Sortering og filtrering -->
+        <div class="controls-section">
+            <div class="sort-section">
+                <h3>Sorter:</h3>
+                <div class="sort-buttons">
+                    <button class="sort-btn active" data-sort="newest">Nyeste først</button>
+                    <button class="sort-btn" data-sort="oldest">Eldste først</button>
+                </div>
+            </div>
+
+            <div class="filter-section">
+                <h3>Filtrer etter kilde:</h3>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-source="alle">Alle</button>
+                    <button class="filter-btn" data-source="VG">VG</button>
+                    <button class="filter-btn" data-source="Aftenposten">Aftenposten</button>
+                    <button class="filter-btn" data-source="NRK">NRK</button>
+                    <button class="filter-btn" data-source="Dagbladet">Dagbladet</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tidslinjen -->
+        <div class="timeline" id="timeline">
+            <!-- Artikler vil bli lagt til her av JavaScript -->
+        </div>
+    </div>
+
+    <script src="timeline.js" data-debate="gaza"></script>
+</body>
+</html>

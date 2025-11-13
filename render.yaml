@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: heledebatten
+    env: node
+    region: frankfurt  # EU region for Norwegian users
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: ANTHROPIC_API_KEY
+        sync: false  # Set this manually in Render dashboard
+      - key: OPENAI_API_KEY
+        sync: false  # Set this manually in Render dashboard
+    disk:
+      name: data
+      mountPath: /opt/render/project/src
+      sizeGB: 1

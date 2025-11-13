@@ -1,0 +1,970 @@
+{
+  "detectedAt": "2025-10-21T05:04:02.928Z",
+  "method": "Claude 3.5 Haiku (Anthropic)",
+  "totalDebates": 31,
+  "debates": [
+    {
+      "title": "Fyrlyset på Grønland",
+      "description": "Debatt om hvorvidt Fyrlyset er et problem eller en ressurs for området Grønland i Oslo.",
+      "theme": "byutvikling",
+      "summary": "2 artikler diskuterer byutvikling",
+      "keywords": [],
+      "triggerArticle": {
+        "title": "Det er nok nå: Flytt Fyrlyset ut av Grønland!",
+        "url": "https://www.aftenposten.no/meninger/debatt/i/1MKAXQ/det-er-nok-naa-flytt-fyrlyset-ut-av-groenland",
+        "date": "2025-10-19T18:56:07.297Z"
+      },
+      "articles": [
+        {
+          "title": "Det er nok nå: Flytt Fyrlyset ut av Grønland!",
+          "url": "https://www.aftenposten.no/meninger/debatt/i/1MKAXQ/det-er-nok-naa-flytt-fyrlyset-ut-av-groenland",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:07.297Z"
+        },
+        {
+          "title": "Fyrlyset er ikke årsaken til utfordringene på Grønland",
+          "url": "https://www.aftenposten.no/meninger/debatt/i/lw6yve/rusmiljoeet-paa-groenland-er-ikke-skapt-av-fyrlyset",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:07.297Z"
+        }
+      ],
+      "reasoning": "To artikler som direkte diskuterer Fyrlyset og dets rolle på Grønland, med ulike perspektiver"
+    },
+    {
+      "title": "Diplomatbarns rettigheter",
+      "description": "Diskusjon om rettigheter og utfordringer for barn som vokser opp i diplomatfamilier.",
+      "theme": "oppvekst",
+      "summary": "2 artikler diskuterer oppvekst",
+      "keywords": [],
+      "triggerArticle": {
+        "title": "Jeg vokste opp som diplomatbarn. Det er et svært privilegert og variert liv.",
+        "url": "https://www.aftenposten.no/meninger/debatt/i/B0gK0l/unyansert-om-diplomatbarn-aftenposten",
+        "date": "2025-10-19T18:56:07.297Z"
+      },
+      "articles": [
+        {
+          "title": "Jeg vokste opp som diplomatbarn. Det er et svært privilegert og variert liv.",
+          "url": "https://www.aftenposten.no/meninger/debatt/i/B0gK0l/unyansert-om-diplomatbarn-aftenposten",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:07.297Z"
+        },
+        {
+          "title": "Diplomatbarn må få lovfestet rett til plass på nærskolen ved retur til Norge",
+          "url": "https://www.aftenposten.no/meninger/debatt/i/jQRGlq/vi-maa-gjoere-mer-for-diplomatbarna",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:07.297Z"
+        }
+      ],
+      "reasoning": "To artikler som belyser ulike sider ved å være diplomatbarn, inkludert skoleplassutfordringer"
+    },
+    {
+      "title": "Rasisme og virkelighetsforståelse",
+      "description": "Diskusjon om ulike perspektiver på rasisme og hvordan disse tolkes i samfunnet",
+      "theme": "sosial rettferdighet",
+      "summary": "2 artikler diskuterer sosial rettferdighet",
+      "keywords": [],
+      "triggerArticle": {
+        "title": "To virkelighetsforståelser av rasisme kræsjer",
+        "url": "https://www.aftenposten.no/meninger/debatt/i/JbkboX/i-debatten-om-durek-og-rasisme-kraesjer-to-forstaaelser",
+        "date": "2025-10-19T18:56:07.296Z"
+      },
+      "articles": [
+        {
+          "title": "To virkelighetsforståelser av rasisme kræsjer",
+          "url": "https://www.aftenposten.no/meninger/debatt/i/JbkboX/i-debatten-om-durek-og-rasisme-kraesjer-to-forstaaelser",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:07.296Z"
+        },
+        {
+          "title": "Jeg angripes for «antisemittisme». Begrepet er for meg meningsløst i dag.",
+          "url": "https://www.aftenposten.no/meninger/debatt/i/935zQw/antisemittisme-og-folkemord",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:07.296Z"
+        }
+      ],
+      "reasoning": "Artiklene handler om ulike forståelser av rasisme og hvordan begrepet tolkes"
+    },
+    {
+      "title": "Klimadebatt og vitenskapelig metode",
+      "description": "Kritisk gjennomgang av CO2-hypotesen og klimaendringer",
+      "theme": "klima",
+      "summary": "2 artikler diskuterer klima",
+      "keywords": [],
+      "triggerArticle": {
+        "title": "Hvis CO2-hypotesen er korrekt, bør den ha styrke nok i seg selv til å tåle en vitenskapelig debatt",
+        "url": "https://www.aftenposten.no/meninger/debatt/i/ny8LBo/lurt-aa-vaere-litt-kritisk",
+        "date": "2025-10-19T18:56:06.098Z"
+      },
+      "articles": [
+        {
+          "title": "Hvis CO2-hypotesen er korrekt, bør den ha styrke nok i seg selv til å tåle en vitenskapelig debatt",
+          "url": "https://www.aftenposten.no/meninger/debatt/i/ny8LBo/lurt-aa-vaere-litt-kritisk",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:06.098Z"
+        },
+        {
+          "title": "Plastkrisen skjer også hjemme",
+          "url": "https://www.aftenposten.no/meninger/debatt/i/B0oVGe/plastkrisen-skjer-ogsaa-hjemme",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:07.296Z"
+        }
+      ],
+      "reasoning": "Artiklene berører klimaspørsmål og vitenskapelig tilnærming til miljøutfordringer"
+    },
+    {
+      "title": "Politisk landskap i endring",
+      "description": "Analyse av politiske strømninger og mulige fremtidige endringer",
+      "theme": "politikk",
+      "summary": "3 artikler diskuterer politikk",
+      "keywords": [],
+      "triggerArticle": {
+        "title": "Får vi et nytt politisk landskap?",
+        "url": "https://www.aftenposten.no/meninger/kommentar/i/mPOa81/faar-vi-et-nytt-politisk-landskap",
+        "date": "2025-10-19T18:56:06.097Z"
+      },
+      "articles": [
+        {
+          "title": "Får vi et nytt politisk landskap?",
+          "url": "https://www.aftenposten.no/meninger/kommentar/i/mPOa81/faar-vi-et-nytt-politisk-landskap",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:06.097Z"
+        },
+        {
+          "title": "Trumps metode: Slik styrer han USA mot autokrati",
+          "url": "https://www.aftenposten.no/meninger/kronikk/i/KMowkM/trumps-metode-slik-styrer-han-usa-mot-autokrati",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:07.296Z"
+        },
+        {
+          "title": "Det er ikke sosialdemokratisk suksess Norge utmerker seg på i Europa",
+          "url": "https://www.aftenposten.no/meninger/kommentar/i/3Mrk7A/hvordan-kan-demokratiet-bevare-styringskraft-og-unngaa-polarisering",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:07.296Z"
+        }
+      ],
+      "reasoning": "Artiklene diskuterer politiske endringer, maktstrukturer og demokratiske utfordringer"
+    },
+    {
+      "title": "Utdanning og kunnskapsformidling",
+      "description": "Kritisk blikk på utdanningssystemets håndtering av komplekse temaer",
+      "theme": "utdanning",
+      "summary": "2 artikler diskuterer utdanning",
+      "keywords": [],
+      "triggerArticle": {
+        "title": "Tre grunner til at skolen svikter i kontroversielle saker",
+        "url": "https://www.aftenposten.no/meninger/debatt/i/vg0WEB/med-taushet-i-klasserommet-svikter-vi-ungdommen",
+        "date": "2025-10-19T18:56:07.296Z"
+      },
+      "articles": [
+        {
+          "title": "Tre grunner til at skolen svikter i kontroversielle saker",
+          "url": "https://www.aftenposten.no/meninger/debatt/i/vg0WEB/med-taushet-i-klasserommet-svikter-vi-ungdommen",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:07.296Z"
+        },
+        {
+          "title": "Å fjerne kunnskap om vold og overgrep fra sykepleierutdanningen er et feilgreip",
+          "url": "https://www.aftenposten.no/meninger/debatt/i/almgmA/aa-fjerne-kunnskap-om-vold-og-overgrep-fra-sykepleierutdanningen-er-et",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:07.296Z"
+        }
+      ],
+      "reasoning": "Artiklene fokuserer på skolens rolle i formidling av vanskelige og kontroversielle temaer"
+    },
+    {
+      "title": "Medienes rolle i demokratiet",
+      "description": "Diskusjon om hvordan medier påvirker offentlig samtale, informasjonskvalitet og demokratiske prosesser",
+      "theme": "medier og demokrati",
+      "summary": "3 artikler diskuterer medier og demokrati",
+      "keywords": [],
+      "triggerArticle": {
+        "title": "Når norske medier velger klikk fremfor innsikt, forsvinner viktige stemmer fra samfunnsdebatten.",
+        "url": "https://www.aftenposten.no/meninger/kronikk/i/vg0nPB/en-kronikk-om-kronikken",
+        "date": "2025-10-19T18:56:06.097Z"
+      },
+      "articles": [
+        {
+          "title": "Når norske medier velger klikk fremfor innsikt, forsvinner viktige stemmer fra samfunnsdebatten.",
+          "url": "https://www.aftenposten.no/meninger/kronikk/i/vg0nPB/en-kronikk-om-kronikken",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:06.097Z"
+        },
+        {
+          "title": "Hva skjer når velgerne ikke lenger deler samme virkelighet?",
+          "url": "https://www.aftenposten.no/meninger/debatt/i/gw5RLB/aarets-valgdeltagelse-boer-gjoere-deg-glad-og-betenkt",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:06.097Z"
+        },
+        {
+          "title": "Vi trenger ikke flere vrangforestillinger her i verden",
+          "url": "https://www.aftenposten.no/meninger/debatt/i/73bRkB/hvorfor-kappes-det-om-aa-stemple-charlie-kirk-som-hatefull",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:06.097Z"
+        }
+      ],
+      "reasoning": "Artiklene handler om mediers ansvar, informasjonskvalitet og utfordringer i den offentlige samtalen"
+    },
+    {
+      "title": "Politisk polarisering og valgkamp",
+      "description": "Analyse av økende politisk splittelse, valgkampstrategier og demokratiske utfordringer",
+      "theme": "politikk",
+      "summary": "4 artikler diskuterer politikk",
+      "keywords": [],
+      "triggerArticle": {
+        "title": "Hva skjer når velgerne ikke lenger deler samme virkelighet?",
+        "url": "https://www.aftenposten.no/meninger/debatt/i/gw5RLB/aarets-valgdeltagelse-boer-gjoere-deg-glad-og-betenkt",
+        "date": "2025-10-19T18:56:06.097Z"
+      },
+      "articles": [
+        {
+          "title": "Hva skjer når velgerne ikke lenger deler samme virkelighet?",
+          "url": "https://www.aftenposten.no/meninger/debatt/i/gw5RLB/aarets-valgdeltagelse-boer-gjoere-deg-glad-og-betenkt",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:06.097Z"
+        },
+        {
+          "title": "Trump leder nå en radikal, kristen revolusjon",
+          "url": "https://www.aftenposten.no/meninger/kommentar/i/KMdndy/kristningen-av-amerika",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:06.097Z"
+        },
+        {
+          "title": "Han vil rappe et valg. Skal Europa sitte stille og se på?",
+          "url": "https://www.aftenposten.no/meninger/kommentar/i/OowjK3/valget-putin-proever-aa-stjele",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:06.097Z"
+        },
+        {
+          "title": "Trump har presset henne hardt og lenge. Nå er det snart full knockout.",
+          "url": "https://www.aftenposten.no/meninger/kommentar/i/4By02E/trump-slaar-knockout-paa-rettsstaten",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:06.097Z"
+        }
+      ],
+      "reasoning": "Artiklene diskuterer politisk konflikt, valgkamp og demokratiske prosesser med fokus på Trump og internasjonal politikk"
+    },
+    {
+      "title": "Identitet og språk",
+      "description": "Refleksjon over språkbruk, sosiale normer og personlig utvikling",
+      "theme": "sosial identitet",
+      "summary": "3 artikler diskuterer sosial identitet",
+      "keywords": [],
+      "triggerArticle": {
+        "title": "Jeg brukte n-ordet i alle år. Trodde det viste hvor trygg jeg var i meg selv.",
+        "url": "https://www.aftenposten.no/meninger/kronikk/i/XjKmdm/glem-ikke-kjaerligheten-det-har-holmlia-laert-meg",
+        "date": "2025-10-19T18:56:06.097Z"
+      },
+      "articles": [
+        {
+          "title": "Jeg brukte n-ordet i alle år. Trodde det viste hvor trygg jeg var i meg selv.",
+          "url": "https://www.aftenposten.no/meninger/kronikk/i/XjKmdm/glem-ikke-kjaerligheten-det-har-holmlia-laert-meg",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:06.097Z"
+        },
+        {
+          "title": "Kjør gjerne debatt om kvotering, dere unge kvinner. Men skaff deg en utdanning og jobb mens vi snakker.",
+          "url": "https://www.aftenposten.no/meninger/kronikk/i/bmRWqd/kjoer-gjerne-debatt-om-kvotering-dere-unge-kvinner-men-skaff-deg-en-u",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:06.097Z"
+        },
+        {
+          "title": "«Harald og sytepavene» er ikke en reklameplakat for en behandlingsmetode",
+          "url": "https://www.aftenposten.no/meninger/debatt/i/alg40E/dokumentaren-harald-og-sytepavene-er-ikke-en-reklameplakat-for-en-be",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:06.097Z"
+        }
+      ],
+      "reasoning": "Artiklene handler om språk, sosiale normer, kjønnsroller og personlig utvikling"
+    },
+    {
+      "title": "Ytringsfrihet og pressens rolle",
+      "description": "Diskusjon om pressens vilkår, ytringsfrihet og hvordan samfunnet håndterer kritisk journalistikk",
+      "theme": "medier og demokrati",
+      "summary": "3 artikler diskuterer medier og demokrati",
+      "keywords": [],
+      "triggerArticle": {
+        "title": "Debatt: Kongens møte med pressen på torsdag var et sørgelig syn",
+        "url": "https://www.aftenposten.no/meninger/debatt/i/MnzG25/det-er-tid-for-lederskap-og-handlekraft-ikke-bare-prat-og-taalmodighet",
+        "date": "2025-10-19T18:56:06.096Z"
+      },
+      "articles": [
+        {
+          "title": "Debatt: Kongens møte med pressen på torsdag var et sørgelig syn",
+          "url": "https://www.aftenposten.no/meninger/debatt/i/MnzG25/det-er-tid-for-lederskap-og-handlekraft-ikke-bare-prat-og-taalmodighet",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:06.096Z"
+        },
+        {
+          "title": "Regjeringens strategi for ytringsfrihet har noen hull som bør tettes raskt",
+          "url": "https://www.aftenposten.no/meninger/debatt/i/1MmJaW/regjeringens-strategi-for-ytringsfrihet-har-noen-hull-som-boer-tettes-r",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:04.895Z"
+        },
+        {
+          "title": "Det offentlige ordskiftet etter drapet på Tamima Nibras Juhar vitner om en berøringsangst",
+          "url": "https://www.aftenposten.no/meninger/kronikk/i/dR62RO/den-islamofobe-elefanten-i-rommet-paakaller-oppmerksomhet",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:06.096Z"
+        }
+      ],
+      "reasoning": "Artiklene handler om pressens utfordringer, ytringsfrihetens grenser og samfunnets evne til å diskutere vanskelige tema"
+    },
+    {
+      "title": "Israels krig og antisemittisme",
+      "description": "Debatt om Israels konflikt i Gaza og hvordan krigen påvirker diskusjonen om jødehat",
+      "theme": "internasjonal politikk",
+      "summary": "2 artikler diskuterer internasjonal politikk",
+      "keywords": [],
+      "triggerArticle": {
+        "title": "Israels krig i Gaza blir brukt til å rettferdiggjøre jødehat. Det er forkastelig.",
+        "url": "https://www.aftenposten.no/meninger/leder/i/0VP5a0/joedehat-maa-bekjempes",
+        "date": "2025-10-19T18:56:04.895Z"
+      },
+      "articles": [
+        {
+          "title": "Israels krig i Gaza blir brukt til å rettferdiggjøre jødehat. Det er forkastelig.",
+          "url": "https://www.aftenposten.no/meninger/leder/i/0VP5a0/joedehat-maa-bekjempes",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:04.895Z"
+        },
+        {
+          "title": "Trump hevder at Europa blir «invadert» av ulovlige migranter. Men tallene viser noe helt annet.",
+          "url": "https://www.aftenposten.no/meninger/kommentar/i/kwl4QB/trump-traff-et-oemt-punkt-hos-europa",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:04.895Z"
+        }
+      ],
+      "reasoning": "Artiklene diskuterer konflikt, migrasjon og hvordan politiske konflikter skaper fordommer"
+    },
+    {
+      "title": "Arbeidslivets endringer",
+      "description": "Diskusjon om hjemmekontor, permisjonsordninger og nye arbeidsformer",
+      "theme": "arbeidsliv",
+      "summary": "3 artikler diskuterer arbeidsliv",
+      "keywords": [],
+      "triggerArticle": {
+        "title": "Pappaperm som privat ansatt? Det betyr økonomisk trøbbel.",
+        "url": "https://www.aftenposten.no/meninger/debatt/i/73bz7V/pappaperm-med-nav-vi-blir-straffet-oekonomisk-for-aa-foelge-reglene",
+        "date": "2025-10-19T18:56:04.895Z"
+      },
+      "articles": [
+        {
+          "title": "Pappaperm som privat ansatt? Det betyr økonomisk trøbbel.",
+          "url": "https://www.aftenposten.no/meninger/debatt/i/73bz7V/pappaperm-med-nav-vi-blir-straffet-oekonomisk-for-aa-foelge-reglene",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:04.895Z"
+        },
+        {
+          "title": "Mulighet til hjemmekontor har vært blant de viktigste årsakene til at ansatte ønsker å jobbe hos oss",
+          "url": "https://www.aftenposten.no/meninger/debatt/i/Jbkmg7/hjemmekontor-la-fredagen-bli-en-arbeidsdag-ikke-en-moetedag",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:04.895Z"
+        },
+        {
+          "title": "Uten omfattende avgiftsfritak ville nok de fleste valgt fossilbil",
+          "url": "https://www.aftenposten.no/meninger/kronikk/i/8qeWLw/klimaendringer-er-et-alvorlig-problem-som-krever-serioes-politikk",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:04.895Z"
+        }
+      ],
+      "reasoning": "Artiklene handler om fleksible arbeidsordninger, permisjon og hvordan arbeidsmarkedet endrer seg"
+    },
+    {
+      "title": "Israels krig i Gaza",
+      "description": "Debatt om Israels militære operasjoner i Gaza og internasjonal respons på konflikten",
+      "theme": "internasjonal konflikt",
+      "summary": "3 artikler diskuterer internasjonal konflikt",
+      "keywords": [],
+      "triggerArticle": {
+        "title": "Vi er mange jøder som mener at Israel begår folkemord i Palestina",
+        "url": "https://www.aftenposten.no/meninger/debatt/i/rPkJXA/vi-er-mange-joeder-som-mener-at-israel-begaar-folkemord-i-palestina",
+        "date": "2025-10-19T18:56:04.895Z"
+      },
+      "articles": [
+        {
+          "title": "Vi er mange jøder som mener at Israel begår folkemord i Palestina",
+          "url": "https://www.aftenposten.no/meninger/debatt/i/rPkJXA/vi-er-mange-joeder-som-mener-at-israel-begaar-folkemord-i-palestina",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:04.895Z"
+        },
+        {
+          "title": "Antisemittismens mange ansikter",
+          "url": "https://www.aftenposten.no/meninger/kronikk/i/LM8599/antisemittismens-mange-ansikter-norge-to-aar-etter-7-oktober",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:04.894Z"
+        },
+        {
+          "title": "Skal en kunstner stå til ansvar for dagens lidelser og død på Gaza? Det er like absurd som det er nedrig.",
+          "url": "https://www.aftenposten.no/meninger/debatt/i/mPXr7l/boikott-av-et-minnesmerke",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:04.894Z"
+        }
+      ],
+      "reasoning": "Artiklene diskuterer Israel, Gaza, antisemittisme og krigens moralske aspekter"
+    },
+    {
+      "title": "Kjønnsroller og arbeidsliv",
+      "description": "Diskusjon om likestilling, foreldrepermisjon og kvinners plass i arbeidslivet",
+      "theme": "kjønnsroller",
+      "summary": "3 artikler diskuterer kjønnsroller",
+      "keywords": [],
+      "triggerArticle": {
+        "title": "Vi er 123 år unna likestilling i arbeidslivet",
+        "url": "https://www.aftenposten.no/meninger/debatt/i/5E948E/likestilling-uten-tiltak-er-en-illusjon",
+        "date": "2025-10-19T18:56:04.895Z"
+      },
+      "articles": [
+        {
+          "title": "Vi er 123 år unna likestilling i arbeidslivet",
+          "url": "https://www.aftenposten.no/meninger/debatt/i/5E948E/likestilling-uten-tiltak-er-en-illusjon",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:04.895Z"
+        },
+        {
+          "title": "Kvinner hører ikke hjemme ved kjøkkenbenken. Men hører småbarn hjemme i barnehagen?",
+          "url": "https://www.aftenposten.no/meninger/debatt/i/kw2lpj/kvinner-hoerer-ikke-hjemme-ved-kjoekkenbenken-men-hoerer-smaabarna-hjemme",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:04.894Z"
+        },
+        {
+          "title": "Er fedrekvoten egentlig utdatert?",
+          "url": "https://www.aftenposten.no/meninger/debatt/i/B0oOP9/fedrekvoten-et-utdatert-familiepolitisk-minefelt",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:04.894Z"
+        }
+      ],
+      "reasoning": "Artiklene tar opp likestilling, fedrekvote og kvinners rolle i samfunnet"
+    },
+    {
+      "title": "Nasjonal sikkerhet og trusselbildet",
+      "description": "Analyse av sikkerhetspolitiske utfordringer og trusler mot Norge",
+      "theme": "sikkerhetspolitikk",
+      "summary": "3 artikler diskuterer sikkerhetspolitikk",
+      "keywords": [],
+      "triggerArticle": {
+        "title": "Russlands trussel gjør Norges sårbarhet for droner både farligere og tydeligere",
+        "url": "https://www.aftenposten.no/meninger/debatt/i/OowJw1/russlands-trussel-gjoer-norges-saarbarhet-for-droner-baade-farligere-og-t",
+        "date": "2025-10-19T18:56:04.895Z"
+      },
+      "articles": [
+        {
+          "title": "Russlands trussel gjør Norges sårbarhet for droner både farligere og tydeligere",
+          "url": "https://www.aftenposten.no/meninger/debatt/i/OowJw1/russlands-trussel-gjoer-norges-saarbarhet-for-droner-baade-farligere-og-t",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:04.895Z"
+        },
+        {
+          "title": "Mer vedlikehold og mer beredskap – fordi Norge ikke kan stoppe opp",
+          "url": "https://www.aftenposten.no/meninger/debatt/i/RzvgPA/mer-vedlikehold-og-mer-beredskap-fordi-norge-ikke-kan-stoppe-opp",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:04.894Z"
+        },
+        {
+          "title": "Mens vi så mot Mekka, kom trusselen fra Kreml",
+          "url": "https://www.aftenposten.no/meninger/debatt/i/1M1O9Q/trusselen-kom-ikke-fra-koranen-men-fra-kreml",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:03.659Z"
+        }
+      ],
+      "reasoning": "Artiklene diskuterer nasjonalt forsvar, beredskap og geopolitiske trusler"
+    },
+    {
+      "title": "Trump og demokratiets fremtid",
+      "description": "Diskusjon om Donald Trumps politiske strategi og potensielle trussel mot demokratiet",
+      "theme": "politikk",
+      "summary": "4 artikler diskuterer politikk",
+      "keywords": [],
+      "triggerArticle": {
+        "title": "Hitler gjorde det. Kina gjorde det. Vil Trump gjøre det samme?",
+        "url": "https://www.aftenposten.no/meninger/kommentar/i/Av6vpA/straff-for-fredsprisen",
+        "date": "2025-10-19T18:56:03.659Z"
+      },
+      "articles": [
+        {
+          "title": "Hitler gjorde det. Kina gjorde det. Vil Trump gjøre det samme?",
+          "url": "https://www.aftenposten.no/meninger/kommentar/i/Av6vpA/straff-for-fredsprisen",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:03.659Z"
+        },
+        {
+          "title": "Hva om fredsprisen kan få Trump til å velge fred?",
+          "url": "https://www.aftenposten.no/meninger/debatt/i/GyoM5B/kan-nobelprisen-brukes-som-lokkemiddel",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:03.659Z"
+        },
+        {
+          "title": "Et av Magas store forbilder vakler. Trumps forsøk på å redde ham vil mislykkes.",
+          "url": "https://www.aftenposten.no/meninger/kommentar/i/QMQAvq/trump-vil-redde-sin-favorittpresident-det-er-doemt-til-aa-mislykkes",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:03.659Z"
+        },
+        {
+          "title": "Det ble pinlige scener. Men Trump fortjener ros.",
+          "url": "https://www.aftenposten.no/meninger/kommentar/i/OoG2bA/trump-tok-en-viktig-seier-andre-maa-soerge-for-at-den-holder-helt-inn",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:03.652Z"
+        }
+      ],
+      "reasoning": "Artiklene diskuterer Trump fra ulike perspektiver, med fokus på hans politiske fremferd og demokratiske implikasjoner"
+    },
+    {
+      "title": "Tradisjonelle kjønnsroller og ekteskap",
+      "description": "Debatt om tradisjonelle ekteskapsroller og deres relevans i moderne samfunn",
+      "theme": "kjønnsroller",
+      "summary": "2 artikler diskuterer kjønnsroller",
+      "keywords": [],
+      "triggerArticle": {
+        "title": "Jeg har i mange år arbeidet som skilsmisseadvokat. Dette bør du som «tradwife» vite.",
+        "url": "https://www.aftenposten.no/meninger/debatt/i/63m9WL/veien-er-kort-fra-tradwife-til-dagpengemottager",
+        "date": "2025-10-19T18:56:03.659Z"
+      },
+      "articles": [
+        {
+          "title": "Jeg har i mange år arbeidet som skilsmisseadvokat. Dette bør du som «tradwife» vite.",
+          "url": "https://www.aftenposten.no/meninger/debatt/i/63m9WL/veien-er-kort-fra-tradwife-til-dagpengemottager",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:03.659Z"
+        },
+        {
+          "title": "Telenor-reklamen viser hvor overbeskyttet barn er",
+          "url": "https://www.aftenposten.no/meninger/debatt/i/zAdlGw/telenor-reklamen-viser-hvordan-vi-gjoer-barna-vaare-mindre-robuste",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:03.659Z"
+        }
+      ],
+      "reasoning": "Artiklene belyser ulike aspekter ved tradisjonelle kjønnsroller og familiestrukturer"
+    },
+    {
+      "title": "Klimatiltak og teknologisk omstilling",
+      "description": "Diskusjon om klimatiltak, teknologisk utvikling og bærekraftige løsninger",
+      "theme": "klima",
+      "summary": "3 artikler diskuterer klima",
+      "keywords": [],
+      "triggerArticle": {
+        "title": "Kostbart, men effektivt klimaskifte på hjul",
+        "url": "https://www.aftenposten.no/meninger/debatt/i/pPod26/ja-elbilstoetten-er-dyr-men-hva-er-alternativet",
+        "date": "2025-10-19T18:56:03.659Z"
+      },
+      "articles": [
+        {
+          "title": "Kostbart, men effektivt klimaskifte på hjul",
+          "url": "https://www.aftenposten.no/meninger/debatt/i/pPod26/ja-elbilstoetten-er-dyr-men-hva-er-alternativet",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:03.659Z"
+        },
+        {
+          "title": "Når landbruket blir digitalt, mister dyrene sin verdighet",
+          "url": "https://www.aftenposten.no/meninger/debatt/i/8qeMg1/virtuelle-gjerder-gir-bonden-frihet-og-dyrene-smerte",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:03.659Z"
+        },
+        {
+          "title": "KI-utviklingen de siste årene har virkelig rukket å bli dystopisk",
+          "url": "https://www.aftenposten.no/meninger/kommentar/i/kw2gLX/ki-utviklingen-ligner-mer-og-mer-paa-en-ny-opplysningstid-med-motsatt",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:03.652Z"
+        }
+      ],
+      "reasoning": "Artiklene tar for seg teknologisk utvikling, digitalisering og klimautfordringer"
+    },
+    {
+      "title": "Fredsprisen og internasjonal politikk",
+      "description": "Diskusjon om Nobelfredsprisen, dens betydning og politiske implikasjoner, med fokus på Venezuela og internasjonale konflikter.",
+      "theme": "internasjonal politikk",
+      "summary": "3 artikler diskuterer internasjonal politikk",
+      "keywords": [],
+      "triggerArticle": {
+        "title": "Fredsprisen til María Corina Machado treffer tidsånden",
+        "url": "https://www.aftenposten.no/meninger/kronikk/i/al5eG2/fredsprisen-til-maria-corina-machado-treffer-tidsaanden",
+        "date": "2025-10-19T18:56:03.652Z"
+      },
+      "articles": [
+        {
+          "title": "Fredsprisen til María Corina Machado treffer tidsånden",
+          "url": "https://www.aftenposten.no/meninger/kronikk/i/al5eG2/fredsprisen-til-maria-corina-machado-treffer-tidsaanden",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:03.652Z"
+        },
+        {
+          "title": "Trump er sur fordi han ikke får fredsprisen. Han kan takke sin egen utenriksminister.",
+          "url": "https://www.aftenposten.no/meninger/kommentar/i/XjvE3g/denne-fredsprisen-var-baade-dristig-og-riktig",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:03.652Z"
+        },
+        {
+          "title": "Venezuelanere flest er nok mer opptatt av å overleve enn av Nobelprisen",
+          "url": "https://www.aftenposten.no/meninger/kronikk/i/Ppk25e/kan-fredsprisen-skape-endring-i-venezuela-det-avhenger-i-stor-grad-av",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:02.399Z"
+        }
+      ],
+      "reasoning": "Artiklene diskuterer Nobelfredsprisen, dens politiske kontekst, og reaksjonene rundt tildelingen, med særlig fokus på Venezuela og internasjonale politiske figurer"
+    },
+    {
+      "title": "Autisme og faglig forståelse",
+      "description": "Kritisk gjennomgang av hvordan autisme forstås og diagnostiseres i fagmiljøer og samfunnet.",
+      "theme": "helse og diagnose",
+      "summary": "2 artikler diskuterer helse og diagnose",
+      "keywords": [],
+      "triggerArticle": {
+        "title": "«Autismeepidemien» er skapt av fagfolk og samfunn",
+        "url": "https://www.aftenposten.no/meninger/kronikk/i/rPBVBa/autismeepidemien-er-skapt-av-fagfolk-og-samfunn",
+        "date": "2025-10-19T18:56:03.652Z"
+      },
+      "articles": [
+        {
+          "title": "«Autismeepidemien» er skapt av fagfolk og samfunn",
+          "url": "https://www.aftenposten.no/meninger/kronikk/i/rPBVBa/autismeepidemien-er-skapt-av-fagfolk-og-samfunn",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:03.652Z"
+        },
+        {
+          "title": "Vi trenger mer kunnskap om autisme",
+          "url": "https://www.aftenposten.no/meninger/debatt/i/bmyJMk/nei-vi-har-ikke-skapt-autismeepidemien-hilsen-fagfolkene",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:02.399Z"
+        }
+      ],
+      "reasoning": "Artiklene tar for seg forståelsen av autisme, dens diagnostisering og behovet for mer kunnskap"
+    },
+    {
+      "title": "Mediers rolle og etikk",
+      "description": "Kritisk refleksjon over mediers ansvar og opptreden i vanskelige saker, særlig knyttet til personlige tragedier.",
+      "theme": "medieetikk",
+      "summary": "2 artikler diskuterer medieetikk",
+      "keywords": [],
+      "triggerArticle": {
+        "title": "Mediene er nødt til å ta en grundig diskusjon om sin rolle på veien mot Mikkelsens selvmord",
+        "url": "https://www.aftenposten.no/meninger/debatt/i/qP2JX1/medienes-behandling-av-mikkel-eskil-mikkelsen-speiler-et-inhumant-samf",
+        "date": "2025-10-19T18:56:03.652Z"
+      },
+      "articles": [
+        {
+          "title": "Mediene er nødt til å ta en grundig diskusjon om sin rolle på veien mot Mikkelsens selvmord",
+          "url": "https://www.aftenposten.no/meninger/debatt/i/qP2JX1/medienes-behandling-av-mikkel-eskil-mikkelsen-speiler-et-inhumant-samf",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:03.652Z"
+        },
+        {
+          "title": "Podkasten Frifødsel formidler alvorlig feilinformasjon om nyfødte som ikke puster etter fødselen",
+          "url": "https://www.aftenposten.no/meninger/debatt/i/eMbayR/uassisterte-hjemmefoedsler-som-barneleger-er-vi-alvorlig-bekymret",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:03.652Z"
+        }
+      ],
+      "reasoning": "Artiklene diskuterer mediers rolle, ansvar og potensielle skadelige virkninger av journalistisk praksis"
+    },
+    {
+      "title": "Internasjonal geopolitikk og Trump",
+      "description": "Analyse av Donald Trumps internasjonale politiske strategier og relasjoner, særlig mot Kina.",
+      "theme": "internasjonal politikk",
+      "summary": "3 artikler diskuterer internasjonal politikk",
+      "keywords": [],
+      "triggerArticle": {
+        "title": "Donald Trump, can you hear us?",
+        "url": "https://www.aftenposten.no/meninger/i/OoGPJA/kvelden-da-alle-nedturer-var-glemt",
+        "date": "2025-10-19T18:56:03.652Z"
+      },
+      "articles": [
+        {
+          "title": "Donald Trump, can you hear us?",
+          "url": "https://www.aftenposten.no/meninger/i/OoGPJA/kvelden-da-alle-nedturer-var-glemt",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:03.652Z"
+        },
+        {
+          "title": "Trump er sur fordi han ikke får fredsprisen. Han kan takke sin egen utenriksminister.",
+          "url": "https://www.aftenposten.no/meninger/kommentar/i/XjvE3g/denne-fredsprisen-var-baade-dristig-og-riktig",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:03.652Z"
+        },
+        {
+          "title": "Donald Trump hevder han ble tatt på sengen. Nok en gang ser han ut til å undervurdere Kina.",
+          "url": "https://www.aftenposten.no/meninger/kommentar/i/OoG1Jq/xi-jinping-har-overtaket-i-handelskrigen-mot-donald-trump",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:02.399Z"
+        }
+      ],
+      "reasoning": "Artiklene fokuserer på Trump, hans internasjonale posisjon og politiske utfordringer"
+    },
+    {
+      "title": "Innvandring og integrasjon",
+      "description": "Kritisk diskusjon om hvordan Norge håndterer innvandrere og deres barn, med fokus på sosial inkludering og utfordringer.",
+      "theme": "innvandring",
+      "summary": "2 artikler diskuterer innvandring",
+      "keywords": [],
+      "triggerArticle": {
+        "title": "Vi har sviktet innvandrerbarna lenge nok. Hvor lenge skal det få fortsette?",
+        "url": "https://www.aftenposten.no/meninger/debatt/i/OoG2jE/skal-vi-fortsette-aa-svikte-innvandrerbarna-hvor-lenge-og-til-hvilke",
+        "date": "2025-10-19T18:56:02.399Z"
+      },
+      "articles": [
+        {
+          "title": "Vi har sviktet innvandrerbarna lenge nok. Hvor lenge skal det få fortsette?",
+          "url": "https://www.aftenposten.no/meninger/debatt/i/OoG2jE/skal-vi-fortsette-aa-svikte-innvandrerbarna-hvor-lenge-og-til-hvilke",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:02.399Z"
+        },
+        {
+          "title": "Han har rett om innvandringen",
+          "url": "https://www.aftenposten.no/meninger/kommentar/i/QMdy8P/tallene-skremmer-noe-maa-skje-med-innvandringspolitikken",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:02.398Z"
+        }
+      ],
+      "reasoning": "Artiklene diskuterer innvandring, integrasjon og sosiale utfordringer knyttet til innvandrere i Norge"
+    },
+    {
+      "title": "Personvern i digital tidsalder",
+      "description": "Bekymring rundt personlig datadeling, reklame og overvåkning på digitale plattformer.",
+      "theme": "teknologi og personvern",
+      "summary": "2 artikler diskuterer teknologi og personvern",
+      "keywords": [],
+      "triggerArticle": {
+        "title": "Man skal ikke måtte dele personopplysninger, se skadelig innhold eller utsettes for målrettet reklame for å delta i samfunnsdebatten",
+        "url": "https://www.aftenposten.no/meninger/debatt/i/0VM1zA/ytringsfriheten-er-ikke-avhengig-av-store-teknologiselskaper",
+        "date": "2025-10-19T18:56:02.398Z"
+      },
+      "articles": [
+        {
+          "title": "Man skal ikke måtte dele personopplysninger, se skadelig innhold eller utsettes for målrettet reklame for å delta i samfunnsdebatten",
+          "url": "https://www.aftenposten.no/meninger/debatt/i/0VM1zA/ytringsfriheten-er-ikke-avhengig-av-store-teknologiselskaper",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:02.398Z"
+        },
+        {
+          "title": "Internett og sosiale medier er et globalt helseproblem",
+          "url": "https://www.aftenposten.no/meninger/debatt/i/gwgAB1/man-kan-bli-avhengig-av-sosiale-medier-det-er-paa-hoey-tid-aa-vise-ansva",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:02.398Z"
+        }
+      ],
+      "reasoning": "Begge artikler tar opp problematikk rundt personlig informasjon, sosiale medier og digitale trusler"
+    },
+    {
+      "title": "Kjønn, feminisme og samfunn",
+      "description": "Kritisk refleksjon over feministiske perspektiver og deres rolle i samfunnsutviklingen.",
+      "theme": "kjønnsroller",
+      "summary": "2 artikler diskuterer kjønnsroller",
+      "keywords": [],
+      "triggerArticle": {
+        "title": "Kan en feminisme som kun bryr seg om nasjonal fremgang anse seg selv som et frihetsprosjekt?",
+        "url": "https://www.aftenposten.no/meninger/debatt/i/63mJj8/navlebeskuende-likestillingsdebatt",
+        "date": "2025-10-19T18:56:02.398Z"
+      },
+      "articles": [
+        {
+          "title": "Kan en feminisme som kun bryr seg om nasjonal fremgang anse seg selv som et frihetsprosjekt?",
+          "url": "https://www.aftenposten.no/meninger/debatt/i/63mJj8/navlebeskuende-likestillingsdebatt",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:02.398Z"
+        },
+        {
+          "title": "Kravet om kastrering av transpersoner må få et oppgjør",
+          "url": "https://www.aftenposten.no/meninger/debatt/i/bmyg4l/kravet-om-kastrering-av-transpersoner-maa-faa-et-oppgjoer",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:02.398Z"
+        }
+      ],
+      "reasoning": "Artiklene utforsker kjønnsperspektiver, rettigheter og feministisk teori"
+    },
+    {
+      "title": "Tillit og styring i norsk politikk",
+      "description": "Diskusjon om hvordan politiske institusjoner og ledere bygger eller svekker befolkningens tillit.",
+      "theme": "politikk",
+      "summary": "3 artikler diskuterer politikk",
+      "keywords": [],
+      "triggerArticle": {
+        "title": "Målet må være et skattesystem som folk kan stole på, uansett hvilken side som styrer landet.",
+        "url": "https://www.aftenposten.no/meninger/debatt/i/73EgK3/fra-skattelotto-til-skatteforlik",
+        "date": "2025-10-19T18:56:02.398Z"
+      },
+      "articles": [
+        {
+          "title": "Målet må være et skattesystem som folk kan stole på, uansett hvilken side som styrer landet.",
+          "url": "https://www.aftenposten.no/meninger/debatt/i/73EgK3/fra-skattelotto-til-skatteforlik",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:02.398Z"
+        },
+        {
+          "title": "Når regjeringen bygger ned tilliten",
+          "url": "https://www.vg.no/nyheter/i/Av6j2n/naar-regjeringen-bygger-ned-tilliten",
+          "source": "VG",
+          "date": "2025-10-19T18:56:01.962Z"
+        },
+        {
+          "title": "Statsbudsjettet: Ansvarlighet og vanskelige valg",
+          "url": "https://www.vg.no/nyheter/i/jQ62VL/statsbudsjettet-ansvarlighet-og-vanskelige-valg",
+          "source": "VG",
+          "date": "2025-10-19T18:56:01.962Z"
+        }
+      ],
+      "reasoning": "Artiklene fokuserer på tillitens betydning i politisk styring, skattesystem og statsbudsjett"
+    },
+    {
+      "title": "Klimakrise og politiske ambisjoner",
+      "description": "Debatt om nødvendigheten av ambisiøse klimatiltak og hvordan Norge bør respondere på klimautfordringene.",
+      "theme": "klima",
+      "summary": "2 artikler diskuterer klima",
+      "keywords": [],
+      "triggerArticle": {
+        "title": "Klimaforskere: Derfor må norsk politikk ha ambisiøse klimamål",
+        "url": "https://www.aftenposten.no/meninger/debatt/i/dRx0EB/retorisk-rot-om-klimapolitikk",
+        "date": "2025-10-19T18:56:02.398Z"
+      },
+      "articles": [
+        {
+          "title": "Klimaforskere: Derfor må norsk politikk ha ambisiøse klimamål",
+          "url": "https://www.aftenposten.no/meninger/debatt/i/dRx0EB/retorisk-rot-om-klimapolitikk",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:02.398Z"
+        },
+        {
+          "title": "Trygghet er mer enn Forsvaret",
+          "url": "https://www.vg.no/nyheter/i/OoGw3E/politiet-maa-styrkes",
+          "source": "VG",
+          "date": "2025-10-19T18:56:01.962Z"
+        }
+      ],
+      "reasoning": "Artiklene diskuterer klimamål og bredere perspektiver på miljøutfordringer"
+    },
+    {
+      "title": "Generasjonsskifte i politikk og samfunn",
+      "description": "Yngre generasjoners økende politiske engasjement og evne til å påvirke samfunnsdebatten.",
+      "theme": "generasjon",
+      "summary": "2 artikler diskuterer generasjon",
+      "keywords": [],
+      "triggerArticle": {
+        "title": "Generasjon Z sitter ikke bare foran skjermen - de velter makten",
+        "url": "https://www.vg.no/nyheter/i/93yL05/generasjon-z-sitter-ikke-bare-foran-skjermen-de-velter-makten",
+        "date": "2025-10-19T18:56:01.962Z"
+      },
+      "articles": [
+        {
+          "title": "Generasjon Z sitter ikke bare foran skjermen - de velter makten",
+          "url": "https://www.vg.no/nyheter/i/93yL05/generasjon-z-sitter-ikke-bare-foran-skjermen-de-velter-makten",
+          "source": "VG",
+          "date": "2025-10-19T18:56:01.962Z"
+        },
+        {
+          "title": "Det finnes alltid håp",
+          "url": "https://www.nrk.no/ytring/det-finnes-alltid-hap-1.17589879",
+          "source": "NRK Ytring",
+          "date": "2025-10-19T14:21:46.000Z"
+        }
+      ],
+      "reasoning": "Artiklene fokuserer på unge menneskers rolle og perspektiver i samfunnet"
+    },
+    {
+      "title": "Tradwives og kjønnsroller",
+      "description": "Debatt om unge kvinners valg av tradisjonelle roller og hvorfor dette provoserer samfunnet.",
+      "theme": "kjønnsroller",
+      "summary": "4 artikler diskuterer kjønnsroller",
+      "keywords": [],
+      "triggerArticle": {
+        "title": "Vi liker ikke det vi ser",
+        "url": "https://www.nrk.no/ytring/vi-liker-ikke-det-vi-ser-1.17592018",
+        "date": "2025-09-30T14:18:46.000Z"
+      },
+      "articles": [
+        {
+          "title": "Husmorsoldatene marsjerer",
+          "url": "https://www.nrk.no/ytring/husmorsoldatene-marsjerer-1.17589974",
+          "source": "NRK Ytring",
+          "date": "2025-10-05T14:52:21.000Z"
+        },
+        {
+          "title": "Prisen for å velje annleis",
+          "url": "https://www.nrk.no/ytring/prisen-for-a-velje-annleis-1.17592172",
+          "source": "NRK Ytring",
+          "date": "2025-10-01T12:49:25.000Z"
+        },
+        {
+          "title": "Vi liker ikke det vi ser",
+          "url": "https://www.nrk.no/ytring/vi-liker-ikke-det-vi-ser-1.17592018",
+          "source": "NRK Ytring",
+          "date": "2025-09-30T14:18:46.000Z"
+        },
+        {
+          "title": "Provoserende husmødre",
+          "url": "https://www.nrk.no/ytring/provoserende-husmodre-1.17589987",
+          "source": "NRK Ytring",
+          "date": "2025-09-30T08:55:38.000Z"
+        }
+      ],
+      "reasoning": "Artiklene diskuterer tradwife-bevegelsen, unge kvinners valg av hjemmeroller, og reaksjonene dette skaper i samfunnet"
+    },
+    {
+      "title": "Ungdoms mentale helse",
+      "description": "Bekymring for unges psykiske tilstand, ensomhet og stress i dagens digitale samfunn.",
+      "theme": "ungdom",
+      "summary": "3 artikler diskuterer ungdom",
+      "keywords": [],
+      "triggerArticle": {
+        "title": "Ungdommens blikk",
+        "url": "https://www.nrk.no/ytring/ungdommens-blikk-1.17576233",
+        "date": "2025-10-10T14:34:19.000Z"
+      },
+      "articles": [
+        {
+          "title": "Ungdommens blikk",
+          "url": "https://www.nrk.no/ytring/ungdommens-blikk-1.17576233",
+          "source": "NRK Ytring",
+          "date": "2025-10-10T14:34:19.000Z"
+        },
+        {
+          "title": "Den farlige tryggheten",
+          "url": "https://www.nrk.no/ytring/den-farlige-tryggheten-1.17516758",
+          "source": "NRK Ytring",
+          "date": "2025-10-06T12:03:48.000Z"
+        },
+        {
+          "title": "Kunsten å besinne seg",
+          "url": "https://www.nrk.no/ytring/kunsten-a-besinne-seg-1.17559862",
+          "source": "NRK Ytring",
+          "date": "2025-10-04T06:54:27.000Z"
+        }
+      ],
+      "reasoning": "Artiklene fokuserer på unges utfordringer, psykisk press og manglende mestring"
+    },
+    {
+      "title": "Midtøsten-konflikt og fred",
+      "description": "Analyse av situasjonen i Gaza, fredsarbeid og internasjonale reaksjoner etter terrorangrepet.",
+      "theme": "internasjonal politikk",
+      "summary": "4 artikler diskuterer internasjonal politikk",
+      "keywords": [],
+      "triggerArticle": {
+        "title": "Terrorangrepet som endret verden ",
+        "url": "https://www.nrk.no/ytring/terrorangrepet-som-endret-verden_-1.17601455",
+        "date": "2025-10-07T15:33:37.000Z"
+      },
+      "articles": [
+        {
+          "title": "Det harde fredsarbeidet begynner nå",
+          "url": "https://www.nrk.no/ytring/det-harde-fredsarbeidet-begynner-na-1.17610182",
+          "source": "NRK Ytring",
+          "date": "2025-10-13T21:05:20.000Z"
+        },
+        {
+          "title": "Hva nå, Venezuela?",
+          "url": "https://www.nrk.no/ytring/hva-na_-venezuela_-1.17606900",
+          "source": "NRK Ytring",
+          "date": "2025-10-10T15:14:07.000Z"
+        },
+        {
+          "title": "Et stort gjennombrudd i Gaza, men langt fram til endelig fred",
+          "url": "https://www.nrk.no/ytring/et-stort-gjennombrudd-i-gaza_-men-langt-fram-til-endelig-fred-1.17604190",
+          "source": "NRK Ytring",
+          "date": "2025-10-09T06:31:56.000Z"
+        },
+        {
+          "title": "Terrorangrepet som endret verden ",
+          "url": "https://www.nrk.no/ytring/terrorangrepet-som-endret-verden_-1.17601455",
+          "source": "NRK Ytring",
+          "date": "2025-10-07T15:33:37.000Z"
+        }
+      ],
+      "reasoning": "Artiklene diskuterer fredsarbeid, politiske prosesser og konfliktdynamikk i Midtøsten"
+    }
+  ]
+}

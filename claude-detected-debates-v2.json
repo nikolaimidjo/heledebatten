@@ -1,0 +1,81 @@
+{
+  "detectedAt": "2025-10-22T19:37:42.848Z",
+  "method": "Claude 3.5 Haiku v2 (med hendelseskontekst)",
+  "totalDebates": 2,
+  "debates": [
+    {
+      "title": "Tradwives og husmorhæren",
+      "description": "Debatt om tradisjonelle kjønnsroller og hjemmeværende kvinner",
+      "theme": "Kjønnsroller og feminisme",
+      "summary": "4 artikler diskuterer Kjønnsroller og feminisme",
+      "debateScore": 9,
+      "eventContext": "Linn Therese Solheim lanserte 'Husmorhæren', en nettbasert gruppe for kvinner som ønsker å være hjemmeværende",
+      "eventDate": "2025-10-22",
+      "keywords": [],
+      "articles": [
+        {
+          "title": "Husmorsoldatene marsjerer",
+          "url": "https://www.nrk.no/ytring/husmorsoldatene-marsjerer-1.17589974",
+          "source": "NRK Ytring",
+          "date": "2025-10-22T19:35:54.831Z"
+        },
+        {
+          "title": "Prisen for å velje annleis",
+          "url": "https://www.nrk.no/ytring/prisen-for-a-velje-annleis-1.17592172",
+          "source": "NRK Ytring",
+          "date": "2025-10-22T19:35:54.831Z"
+        },
+        {
+          "title": "Vi liker ikke det vi ser",
+          "url": "https://www.nrk.no/ytring/vi-liker-ikke-det-vi-ser-1.17592018",
+          "source": "NRK Ytring",
+          "date": "2025-10-22T19:35:54.831Z"
+        },
+        {
+          "title": "Provoserende husmødre",
+          "url": "https://www.nrk.no/ytring/provoserende-husmodre-1.17589987",
+          "source": "NRK Ytring",
+          "date": "2025-10-22T19:35:54.831Z"
+        }
+      ],
+      "reasoning": "Artiklene diskuterer samme fenomen fra ulike perspektiver: Solheims 'Husmorhær', kritikk av tradwife-bevegelsen, unge kvinners valg av hjemmeværende liv. Artiklene er publisert samme dag og analyserer samme sosiale trend med ulike vinklinger - kritisk, forsvarende og analytisk."
+    },
+    {
+      "title": "APs budsjettbløff",
+      "description": "Skandale rundt Arbeiderpartiets brutte valgløfter",
+      "theme": "Politisk troverdighet",
+      "summary": "4 artikler diskuterer Politisk troverdighet",
+      "debateScore": 9,
+      "eventContext": "AP la frem statsbudsjett med kutt i gratis ferge og studielån, stikk i strid med valgløfter",
+      "eventDate": "2025-10-15",
+      "keywords": [],
+      "articles": [
+        {
+          "title": "Støres svindyre tabbe",
+          "url": "https://www.vg.no/nyheter/i/Av4LkM/vg-kommentar-naa-maa-vi-likevel-betale-for-gratis-ferge",
+          "source": "VG",
+          "date": "2025-10-22T19:35:54.663Z"
+        },
+        {
+          "title": "Klart de måtte legge seg flate",
+          "url": "https://www.vg.no/nyheter/i/KMOdeM/klart-de-maatte-legge-seg-flate",
+          "source": "VG",
+          "date": "2025-10-22T19:35:54.663Z"
+        },
+        {
+          "title": "Ubegripelig selvskading",
+          "url": "https://www.nrk.no/ytring/ubegripelig-selvskading-1.17619257",
+          "source": "NRK Ytring",
+          "date": "2025-10-20T12:44:27.000Z"
+        },
+        {
+          "title": "Nå vil alle ta oppgjør med sløsinga",
+          "url": "https://www.nrk.no/ytring/na-vil-alle-ta-oppgjor-med-slosinga-1.17613038",
+          "source": "NRK Ytring",
+          "date": "2025-10-15T15:03:11.000Z"
+        }
+      ],
+      "reasoning": "Artiklene diskuterer samme politiske skandale med ulike ord: 'løftebrudd', 'budsjettbløff', 'sløsing', 'selvskading'. Fokus på Støres brutte løfter om gratis ferge og studielån. Publisert innen 7 dager med eksplisitte referanser til samme hendelse."
+    }
+  ]
+}

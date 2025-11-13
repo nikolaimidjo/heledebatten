@@ -1,0 +1,277 @@
+// Hent og vis debatter på forsiden - Design Brief Implementation
+
+async function loadTopDebates() {
+    try {
+        const response = await fetch('http://localhost:3000/api/debates/top');
+        const data = await response.json();
+
+        if (data.success && data.debates.length > 0) {
+            displayDebates(data.debates);
+        } else {
+            console.error('Ingen debatter funnet');
+            showEmptyState();
+        }
+    } catch (error) {
+        console.error('Feil ved lasting av debatter:', error);
+        showErrorState();
+    }
+}
+
+function showEmptyState() {
+    const loadingEl = document.querySelector('.loading');
+    if (loadingEl) {
+        loadingEl.outerHTML = `
+            <div class="empty-state">
+                <h2>Ingen godkjente debatter ennå</h2>
+                <p>Artikler må godkjennes i admin-panelet før de vises her.</p>
+                <a href="admin.html" class="cta-button">Gå til admin-panel →</a>
+            </div>
+        `;
+    }
+}
+
+function showErrorState() {
+    const loadingEl = document.querySelector('.loading');
+    if (loadingEl) {
+        loadingEl.outerHTML = `
+            <div class="empty-state">
+                <h2>Kunne ikke laste debatter</h2>
+                <p>Det oppstod en feil ved lasting av data. Prøv igjen senere.</p>
+            </div>
+        `;
+    }
+}
+
+// Vis debattene på siden - Design Brief Layout
+function displayDebates(debates) {
+    const loadingEl = document.querySelector('.loading');
+
+    if (debates.length === 0) {
+        showEmptyState();
+        return;
+    }
+
+    // Start dual-column wrapper
+    let html = '<div class="main-content-wrapper">';
+
+    // LEFT COLUMN - Debates (4/5 width)
+    html += '<div class="debates-column">';
+
+    // FEATURED DEBATE (første debatt)
+    const featured = debates[0];
+
+    // Check if this is the tradwife debate
+    const isTradwife = featured.title.toLowerCase().includes('tradwife') ||
+                       featured.title.toLowerCase().includes('husmor') ||
+                       featured.title.toLowerCase().includes('husmorhær');
+
+    html += `
+        <section class="featured-section">
+            <a href="debate.html?id=${featured.id}" class="featured-debate-card">
+                <div class="featured-flex-container">
+                    <!-- Image left side -->
+                    <div class="featured-image-wrapper">
+                        ${featured.imageUrl ? `
+                            <img src="${featured.imageUrl}" alt="${featured.title}" class="featured-debate-image">
+                        ` : `
+                            <div class="featured-image-placeholder">
+                                <div class="placeholder-content">
+                                    <div class="placeholder-icon">📰</div>
+                                    <div class="placeholder-text">Illustrasjon kommer</div>
+                                </div>
+                            </div>
+                        `}
+                    </div>
+
+                    <!-- White content area right side -->
+                    <div class="featured-content-area">
+                        <h1 class="featured-content-title">${featured.title}</h1>
+                        <p class="featured-content-summary">${featured.description}</p>
+
+                        <div class="featured-content-meta">
+                            <div class="meta-stat">
+                                <span class="meta-number">${featured.articleCount}</span>
+                                <span class="meta-label">artikler</span>
+                            </div>
+                            <div class="meta-stat">
+                                <span class="meta-number">${featured.articles ? new Set(featured.articles.map(a => a.source)).size : '—'}</span>
+                                <span class="meta-label">medier</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </section>
+    `;
+
+    // Section divider
+    if (debates.length > 1) {
+        html += '<div class="section-divider"></div>';
+
+        // ANDRE AKTIVE DEBATTER
+        html += `
+            <section class="debates-section">
+                <div class="debates-grid">
+        `;
+
+        // Vis resten av debattene (opptil 5 ekstra)
+        debates.slice(1, 6).forEach(debate => {
+            html += createDebateCard(debate);
+        });
+
+        html += `
+                </div>
+            </section>
+        `;
+    }
+
+    // Close debates column
+    html += '</div>'; // End .debates-column
+
+    // RIGHT COLUMN - Recent Articles Stream (1/5 width)
+    html += `
+        <div class="stream-column">
+            <h3 class="stream-title">Siste artikler</h3>
+            <div id="recent-articles-stream" class="stream-list">
+                <div class="stream-loading">Laster...</div>
+            </div>
+        </div>
+    `;
+
+    // Close main content wrapper
+    html += '</div>'; // End .main-content-wrapper
+
+    // Erstatt loading med innhold
+    if (loadingEl) {
+        loadingEl.outerHTML = html;
+    }
+
+    // Load recent articles stream
+    loadRecentArticles();
+}
+
+// Lag standard debatt-kort
+function createDebateCard(debate) {
+    return `
+        <a href="debate.html?id=${debate.id}" class="debate-card">
+            <!-- Image or placeholder - 4:3 -->
+            <div class="card-image-placeholder">
+                <div class="aspect-ratio-4-3">
+                    ${debate.imageUrl ? `
+                        <img src="${debate.imageUrl}" alt="${debate.title}" class="card-debate-image">
+                    ` : `
+                        <div class="placeholder-content">
+                            <div class="placeholder-icon">📊</div>
+                            <div class="placeholder-text">Illustrasjon kommer</div>
+                        </div>
+                    `}
+                </div>
+            </div>
+
+            <!-- Card content -->
+            <div class="card-content">
+                <div class="card-status">
+                    <span class="status-dot active"></span>
+                    <span class="status-text">AKTIV</span>
+                </div>
+
+                <h3 class="card-title">${debate.title}</h3>
+
+                <div class="card-meta">
+                    <span>${debate.articleCount} artikler</span>
+                    <span>•</span>
+                    <span>${formatDate(debate.latestDate)}</span>
+                </div>
+            </div>
+        </a>
+    `;
+}
+
+// Formater dato
+function formatDate(dateString) {
+    if (!dateString) return 'Ingen dato';
+
+    const date = new Date(dateString);
+    const now = new Date();
+    const diffMs = now - date;
+    const diffHours = Math.floor(diffMs / (1000 * 60 * 60));
+    const diffDays = Math.floor(diffMs / (1000 * 60 * 60 * 24));
+
+    if (diffHours < 1) {
+        return 'Akkurat nå';
+    } else if (diffHours < 24) {
+        return `${diffHours} timer siden`;
+    } else if (diffDays === 1) {
+        return 'I går';
+    } else if (diffDays < 7) {
+        return `${diffDays} dager siden`;
+    } else {
+        return date.toLocaleDateString('no-NO', {
+            day: 'numeric',
+            month: 'short'
+        });
+    }
+}
+
+// Load recent articles stream
+async function loadRecentArticles() {
+    try {
+        const response = await fetch('recent-articles.json');
+        const data = await response.json();
+
+        if (data.articles && data.articles.length > 0) {
+            displayRecentArticles(data.articles);
+        } else {
+            showNoArticles();
+        }
+    } catch (error) {
+        console.error('Error loading recent articles:', error);
+        showNoArticles();
+    }
+}
+
+function displayRecentArticles(articles) {
+    const streamList = document.getElementById('recent-articles-stream');
+    if (!streamList) return;
+
+    let html = '';
+
+    // Show first 15 articles
+    articles.slice(0, 15).forEach(article => {
+        const debateBadge = article.debate
+            ? `<div class="stream-debate-badge">📊 ${article.debate.title}</div>`
+            : '';
+
+        html += `
+            <a href="${article.url}" target="_blank" class="stream-item">
+                <div class="stream-source">${article.source} • ${article.relativeTime}</div>
+                <div class="stream-title-text">${article.title}</div>
+                <div class="stream-author">${article.author || 'Ukjent forfatter'}</div>
+                ${debateBadge}
+            </a>
+        `;
+    });
+
+    // Add "Show all" link at bottom
+    html += `
+        <div class="stream-footer">
+            <a href="#" class="stream-view-all">Vis alle artikler →</a>
+        </div>
+    `;
+
+    streamList.innerHTML = html;
+}
+
+function showNoArticles() {
+    const streamList = document.getElementById('recent-articles-stream');
+    if (!streamList) return;
+
+    streamList.innerHTML = `
+        <div class="stream-empty">
+            Ingen artikler funnet
+        </div>
+    `;
+}
+
+// Last debatter når siden er klar
+document.addEventListener('DOMContentLoaded', loadTopDebates);

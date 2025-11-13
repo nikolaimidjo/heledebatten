@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Norske Debatter - Oversikt</title>
+    <link rel="stylesheet" href="style-designbrief.css">
+    <link rel="stylesheet" href="debate-editor-modal.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1><span class="logo-hele">hele</span><span class="logo-debatten">DEBATTEN</span></h1>
+            <div class="view-toggle" id="header-view-toggle">
+                <!-- Buttons injected by JS -->
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <!-- Debatter lastes dynamisk fra API -->
+        <div class="loading">Laster debatter...</div>
+    </div>
+
+    <footer>
+        <p>Debattartikler samlet fra VG, Aftenposten, NRK, Klassekampen, Dagbladet og andre norske medier</p>
+        <p>Design inspirert av Puck News, Semafor og Notus</p>
+    </footer>
+
+    <!-- Admin Edit Panel (visible only with admin access) -->
+    <div id="admin-edit-panel" class="admin-edit-panel" style="display: none;">
+        <div class="admin-panel-header">
+            <span id="admin-panel-title">✏️ Rediger debatt</span>
+            <button id="admin-mode-toggle" class="admin-mode-toggle" title="Bytt modus">
+                🔀 Endre rekkefølge
+            </button>
+        </div>
+        <div id="edit-mode-content">
+            <select id="debate-selector" class="debate-selector">
+                <option value="">Velg en debatt...</option>
+            </select>
+        </div>
+        <div id="reorder-mode-content" style="display: none;">
+            <p class="reorder-instructions">Dra debattene for å endre rekkefølge</p>
+            <button id="save-order-btn" class="btn btn-primary" style="width: 100%; margin-top: 12px;">
+                💾 Lagre rekkefølge
+            </button>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/sortablejs@1.15.0/Sortable.min.js"></script>
+    <script src="debate-editor-modal.js"></script>
+    <script src="index-loader-designbrief.js"></script>
+</body>
+</html>

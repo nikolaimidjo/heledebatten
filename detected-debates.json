@@ -1,0 +1,426 @@
+{
+  "detectedAt": "2025-10-20T18:35:09.043Z",
+  "totalDebates": 8,
+  "debates": [
+    {
+      "title": "Barn og Samfunnet og Unge",
+      "description": "Debatten startet med \"Barn dør. Hva gjør du?\" og har 5 innlegg fra VG, Aftenposten.",
+      "summary": "5 artikler diskuterer barn, samfunnet, unge",
+      "keywords": [
+        "barn",
+        "samfunnet",
+        "unge",
+        "eiendomsskatt",
+        "kommer",
+        "barselavdelingen",
+        "rakner",
+        "tror",
+        "telenor-reklamen",
+        "viser"
+      ],
+      "tags": [],
+      "triggerArticle": {
+        "title": "Barn dør. Hva gjør du?",
+        "url": "https://www.vg.no/nyheter/i/wg7x71/gaza-barn-doer-hva-gjoer-du",
+        "date": "2025-10-19T18:56:01.962Z"
+      },
+      "articles": [
+        {
+          "title": "Barn dør. Hva gjør du?",
+          "url": "https://www.vg.no/nyheter/i/wg7x71/gaza-barn-doer-hva-gjoer-du",
+          "source": "VG",
+          "date": "2025-10-19T18:56:01.962Z"
+        },
+        {
+          "title": "Gi barn og unge eiendomsskatt",
+          "url": "https://www.aftenposten.no/meninger/kommentar/i/3MWXkA/gi-barn-og-unge-eiendomsskatt",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:02.399Z"
+        },
+        {
+          "title": "Når mor og barn kommer til barselavdelingen, rakner det. Jeg tror jeg vet hvorfor.",
+          "url": "https://www.aftenposten.no/meninger/kommentar/i/KMOGyX/hva-med-aa-snakke-med-dem-som-har-foedt",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:03.659Z"
+        },
+        {
+          "title": "Telenor-reklamen viser hvor overbeskyttet barn er",
+          "url": "https://www.aftenposten.no/meninger/debatt/i/zAdlGw/telenor-reklamen-viser-hvordan-vi-gjoer-barna-vaare-mindre-robuste",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:03.659Z"
+        },
+        {
+          "title": "Mange vil skjerme samfunnet fra farlige barn. Men noen barn trenger også å bli skjermet fra samfunnet.",
+          "url": "https://www.aftenposten.no/meninger/leder/i/LMJxW1/barn-maa-kunne-hindres-i-aa-begaa-alvorlig-kriminalitet",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:06.096Z"
+        }
+      ],
+      "stats": {
+        "articleCount": 5,
+        "sources": [
+          "VG",
+          "Aftenposten"
+        ],
+        "firstArticle": "2025-10-19T18:56:01.962Z",
+        "lastArticle": "2025-10-19T18:56:06.096Z"
+      }
+    },
+    {
+      "title": "Trump og Donald og Kina",
+      "description": "Debatten startet med \"Donald Trump hevder han ble tatt på sengen. Nok en gang ser han ut til å undervurdere Kina.\" og har 4 innlegg fra Aftenposten.",
+      "summary": "4 artikler diskuterer trump, donald, kina",
+      "keywords": [
+        "trump",
+        "donald",
+        "kina",
+        "gjorde",
+        "hevder",
+        "tatt",
+        "sengen",
+        "gang",
+        "undervurdere",
+        "hear"
+      ],
+      "tags": [],
+      "triggerArticle": {
+        "title": "Donald Trump hevder han ble tatt på sengen. Nok en gang ser han ut til å undervurdere Kina.",
+        "url": "https://www.aftenposten.no/meninger/kommentar/i/OoG1Jq/xi-jinping-har-overtaket-i-handelskrigen-mot-donald-trump",
+        "date": "2025-10-19T18:56:02.399Z"
+      },
+      "articles": [
+        {
+          "title": "Donald Trump hevder han ble tatt på sengen. Nok en gang ser han ut til å undervurdere Kina.",
+          "url": "https://www.aftenposten.no/meninger/kommentar/i/OoG1Jq/xi-jinping-har-overtaket-i-handelskrigen-mot-donald-trump",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:02.399Z"
+        },
+        {
+          "title": "Donald Trump, can you hear us?",
+          "url": "https://www.aftenposten.no/meninger/i/OoGPJA/kvelden-da-alle-nedturer-var-glemt",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:03.652Z"
+        },
+        {
+          "title": "Hitler gjorde det. Kina gjorde det. Vil Trump gjøre det samme?",
+          "url": "https://www.aftenposten.no/meninger/kommentar/i/Av6vpA/straff-for-fredsprisen",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:03.659Z"
+        },
+        {
+          "title": "Den eneste som får viljen sin med fredsavtalen, er Donald Trump",
+          "url": "https://www.aftenposten.no/meninger/kommentar/i/8qeA3W/en-trumpete-fredsplan-er-bedre-enn-ingen-fredsplan",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:06.096Z"
+        }
+      ],
+      "stats": {
+        "articleCount": 4,
+        "sources": [
+          "Aftenposten"
+        ],
+        "firstArticle": "2025-10-19T18:56:02.399Z",
+        "lastArticle": "2025-10-19T18:56:06.096Z"
+      }
+    },
+    {
+      "title": "Slik og Holde og Idrettsutøvere",
+      "description": "Debatten startet med \"Slik kan de ikke holde på\" og har 3 innlegg fra VG, Aftenposten.",
+      "summary": "3 artikler diskuterer slik, holde, idrettsutøvere",
+      "keywords": [
+        "slik",
+        "holde",
+        "idrettsutøvere",
+        "spares",
+        "journalistikk",
+        "trumps",
+        "metode",
+        "styrer",
+        "autokrati"
+      ],
+      "tags": [],
+      "triggerArticle": {
+        "title": "Slik kan de ikke holde på",
+        "url": "https://www.vg.no/nyheter/i/pPo34X/vg-kommentar-det-er-uforstaaelig-at-ap-toppene-ikke-fikk-med-seg-sine-egne-kutt",
+        "date": "2025-10-19T18:56:01.962Z"
+      },
+      "articles": [
+        {
+          "title": "Slik kan de ikke holde på",
+          "url": "https://www.vg.no/nyheter/i/pPo34X/vg-kommentar-det-er-uforstaaelig-at-ap-toppene-ikke-fikk-med-seg-sine-egne-kutt",
+          "source": "VG",
+          "date": "2025-10-19T18:56:01.962Z"
+        },
+        {
+          "title": "Idrettsutøvere må spares for slik journalistikk",
+          "url": "https://www.aftenposten.no/meninger/debatt/i/AvjRQ3/aftenpostens-offentlige-gapestokk",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:07.296Z"
+        },
+        {
+          "title": "Trumps metode: Slik styrer han USA mot autokrati",
+          "url": "https://www.aftenposten.no/meninger/kronikk/i/KMowkM/trumps-metode-slik-styrer-han-usa-mot-autokrati",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:07.296Z"
+        }
+      ],
+      "stats": {
+        "articleCount": 3,
+        "sources": [
+          "VG",
+          "Aftenposten"
+        ],
+        "firstArticle": "2025-10-19T18:56:01.962Z",
+        "lastArticle": "2025-10-19T18:56:07.296Z"
+      }
+    },
+    {
+      "title": "Sviktet og Lenge og Linea",
+      "description": "Debatten startet med \"Linea ble sviktet\" og har 3 innlegg fra VG, Aftenposten.",
+      "summary": "3 artikler diskuterer sviktet, lenge, linea",
+      "keywords": [
+        "sviktet",
+        "lenge",
+        "linea",
+        "innvandrerbarna",
+        "fortsette",
+        "samfunnets",
+        "mest",
+        "sårbare",
+        "norge"
+      ],
+      "tags": [],
+      "triggerArticle": {
+        "title": "Linea ble sviktet",
+        "url": "https://www.vg.no/nyheter/i/yEkpMK/shazia-majid-om-linea-saken-og-hvordan-hun-ble-sviktet",
+        "date": "2025-10-19T18:56:01.962Z"
+      },
+      "articles": [
+        {
+          "title": "Linea ble sviktet",
+          "url": "https://www.vg.no/nyheter/i/yEkpMK/shazia-majid-om-linea-saken-og-hvordan-hun-ble-sviktet",
+          "source": "VG",
+          "date": "2025-10-19T18:56:01.962Z"
+        },
+        {
+          "title": "Vi har sviktet innvandrerbarna lenge nok. Hvor lenge skal det få fortsette?",
+          "url": "https://www.aftenposten.no/meninger/debatt/i/OoG2jE/skal-vi-fortsette-aa-svikte-innvandrerbarna-hvor-lenge-og-til-hvilke",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:02.399Z"
+        },
+        {
+          "title": "De er samfunnets mest sårbare. Men de blir sviktet av Norge.",
+          "url": "https://www.aftenposten.no/meninger/leder/i/wgwBmP/svikten-i-barnevernet-er-alvorlig",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:04.895Z"
+        }
+      ],
+      "stats": {
+        "articleCount": 3,
+        "sources": [
+          "VG",
+          "Aftenposten"
+        ],
+        "firstArticle": "2025-10-19T18:56:01.962Z",
+        "lastArticle": "2025-10-19T18:56:04.895Z"
+      }
+    },
+    {
+      "title": "Trenger og Palestinerne og Ledere",
+      "description": "Debatten startet med \"Palestinerne trenger ledere som kan stå opp mot radikalisering\" og har 3 innlegg fra Aftenposten.",
+      "summary": "3 artikler diskuterer trenger, palestinerne, ledere",
+      "keywords": [
+        "trenger",
+        "palestinerne",
+        "ledere",
+        "radikalisering",
+        "kunnskap",
+        "autisme",
+        "vrangforestillinger",
+        "verden"
+      ],
+      "tags": [],
+      "triggerArticle": {
+        "title": "Palestinerne trenger ledere som kan stå opp mot radikalisering",
+        "url": "https://www.aftenposten.no/meninger/leder/i/4B5VWG/skal-det-bli-fred-i-midtoesten-maa-ogsaa-palestinerne-ha-haap-om-en-bedre",
+        "date": "2025-10-19T18:56:02.398Z"
+      },
+      "articles": [
+        {
+          "title": "Palestinerne trenger ledere som kan stå opp mot radikalisering",
+          "url": "https://www.aftenposten.no/meninger/leder/i/4B5VWG/skal-det-bli-fred-i-midtoesten-maa-ogsaa-palestinerne-ha-haap-om-en-bedre",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:02.398Z"
+        },
+        {
+          "title": "Vi trenger mer kunnskap om autisme",
+          "url": "https://www.aftenposten.no/meninger/debatt/i/bmyJMk/nei-vi-har-ikke-skapt-autismeepidemien-hilsen-fagfolkene",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:02.399Z"
+        },
+        {
+          "title": "Vi trenger ikke flere vrangforestillinger her i verden",
+          "url": "https://www.aftenposten.no/meninger/debatt/i/73bRkB/hvorfor-kappes-det-om-aa-stemple-charlie-kirk-som-hatefull",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:06.097Z"
+        }
+      ],
+      "stats": {
+        "articleCount": 3,
+        "sources": [
+          "Aftenposten"
+        ],
+        "firstArticle": "2025-10-19T18:56:02.398Z",
+        "lastArticle": "2025-10-19T18:56:06.097Z"
+      }
+    },
+    {
+      "title": "Norgespris og Lett og Sitter",
+      "description": "Debatten startet med \"Norgespris kan lett bli bedre\" og har 3 innlegg fra Aftenposten.",
+      "summary": "3 artikler diskuterer norgespris, lett, sitter",
+      "keywords": [
+        "norgespris",
+        "lett",
+        "sitter",
+        "igjen",
+        "regningen",
+        "slukk",
+        "rammes"
+      ],
+      "tags": [],
+      "triggerArticle": {
+        "title": "Norgespris kan lett bli bedre",
+        "url": "https://www.aftenposten.no/meninger/debatt/i/wg7AxA/norgespris-kan-lett-bli-bedre",
+        "date": "2025-10-19T18:56:03.659Z"
+      },
+      "articles": [
+        {
+          "title": "Norgespris kan lett bli bedre",
+          "url": "https://www.aftenposten.no/meninger/debatt/i/wg7AxA/norgespris-kan-lett-bli-bedre",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:03.659Z"
+        },
+        {
+          "title": "Hvem sitter igjen med regningen etter norgespris?",
+          "url": "https://www.aftenposten.no/meninger/debatt/i/8qejVG/hvem-sitter-igjen-med-regningen-etter-norgespris",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:06.097Z"
+        },
+        {
+          "title": "Slukk et lys for dem som rammes av norgespris",
+          "url": "https://www.aftenposten.no/meninger/kommentar/i/pP7Qe1/det-blir-norgespris-med-bismak",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:06.098Z"
+        }
+      ],
+      "stats": {
+        "articleCount": 3,
+        "sources": [
+          "Aftenposten"
+        ],
+        "firstArticle": "2025-10-19T18:56:03.659Z",
+        "lastArticle": "2025-10-19T18:56:06.098Z"
+      }
+    },
+    {
+      "title": "Kommer og Mest og Drikker",
+      "description": "Debatten startet med \"De som drikker mest, kommer til å tjene mest\" og har 3 innlegg fra Aftenposten.",
+      "summary": "3 artikler diskuterer kommer, mest, drikker",
+      "keywords": [
+        "kommer",
+        "mest",
+        "drikker",
+        "tjene",
+        "hjelp",
+        "oven",
+        "ansvaret",
+        "dronene"
+      ],
+      "tags": [],
+      "triggerArticle": {
+        "title": "De som drikker mest, kommer til å tjene mest",
+        "url": "https://www.aftenposten.no/meninger/kronikk/i/935gzW/de-som-drikker-mest-kommer-til-aa-tjene-mest",
+        "date": "2025-10-19T18:56:03.659Z"
+      },
+      "articles": [
+        {
+          "title": "De som drikker mest, kommer til å tjene mest",
+          "url": "https://www.aftenposten.no/meninger/kronikk/i/935gzW/de-som-drikker-mest-kommer-til-aa-tjene-mest",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:03.659Z"
+        },
+        {
+          "title": "Kommer det hjelp fra oven?",
+          "url": "https://www.aftenposten.no/meninger/kommentar/i/wgawy4/endelig-gode-nyheter-fra-mars",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:04.895Z"
+        },
+        {
+          "title": "Hvem har ansvaret om dronene kommer?",
+          "url": "https://www.aftenposten.no/meninger/kronikk/i/4BMP9e/hvem-har-ansvaret-om-dronene-kommer",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:07.297Z"
+        }
+      ],
+      "stats": {
+        "articleCount": 3,
+        "sources": [
+          "Aftenposten"
+        ],
+        "firstArticle": "2025-10-19T18:56:03.659Z",
+        "lastArticle": "2025-10-19T18:56:07.297Z"
+      }
+    },
+    {
+      "title": "Charlie og Kirk og Kjølvannet",
+      "description": "Debatten startet med \"I kjølvannet av drapet på Charlie Kirk ser vi en ny norsk offentlighet\" og har 3 innlegg fra Aftenposten.",
+      "summary": "3 artikler diskuterer charlie, kirk, kjølvannet",
+      "keywords": [
+        "charlie",
+        "kirk",
+        "kjølvannet",
+        "drapet",
+        "norsk",
+        "offentlighet",
+        "viktig",
+        "ting",
+        "mangler",
+        "debatten"
+      ],
+      "tags": [],
+      "triggerArticle": {
+        "title": "I kjølvannet av drapet på Charlie Kirk ser vi en ny norsk offentlighet",
+        "url": "https://www.aftenposten.no/meninger/kronikk/i/xmKVQl/i-kjoelvannet-av-drapet-paa-charlie-kirk-ser-vi-en-ny-norsk-offentlighet",
+        "date": "2025-10-19T18:56:06.097Z"
+      },
+      "articles": [
+        {
+          "title": "I kjølvannet av drapet på Charlie Kirk ser vi en ny norsk offentlighet",
+          "url": "https://www.aftenposten.no/meninger/kronikk/i/xmKVQl/i-kjoelvannet-av-drapet-paa-charlie-kirk-ser-vi-en-ny-norsk-offentlighet",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:06.097Z"
+        },
+        {
+          "title": "Én viktig ting mangler i debatten om mordet på Charlie Kirk",
+          "url": "https://www.aftenposten.no/meninger/kommentar/i/GypALV/debatten-om-drapet-paa-charlie-kirk-er-for-enkel",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:07.297Z"
+        },
+        {
+          "title": "Bekmørkt, men ikke svartmaling av Charlie Kirk",
+          "url": "https://www.aftenposten.no/meninger/debatt/i/KMox65/bekmoerkt-men-ikke-svartmaling-av-charlie-kirk",
+          "source": "Aftenposten",
+          "date": "2025-10-19T18:56:07.297Z"
+        }
+      ],
+      "stats": {
+        "articleCount": 3,
+        "sources": [
+          "Aftenposten"
+        ],
+        "firstArticle": "2025-10-19T18:56:06.097Z",
+        "lastArticle": "2025-10-19T18:56:07.297Z"
+      }
+    }
+  ]
+}

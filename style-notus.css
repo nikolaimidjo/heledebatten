@@ -1,0 +1,645 @@
+/* ============================================ */
+/* NOTUS.ORG INSPIRERT DESIGN */
+/* Rent, minimalistisk, innholdsfokusert */
+/* ============================================ */
+
+:root {
+    /* Notus fargepalett - minimalistisk */
+    --notus-bg: #ffffff;
+    --notus-surface: #f8f9fa;
+    --notus-text: #1a1a1a;
+    --notus-text-light: #6b7280;
+    --notus-accent: #2563eb;
+    --notus-accent-hover: #1d4ed8;
+    --notus-border: #e5e7eb;
+    --notus-highlight: #fef3c7;
+
+    /* Spacing */
+    --space-xs: 0.25rem;
+    --space-sm: 0.5rem;
+    --space-md: 1rem;
+    --space-lg: 1.5rem;
+    --space-xl: 2rem;
+    --space-2xl: 3rem;
+    --space-3xl: 4rem;
+}
+
+/* Reset & Base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+    background-color: var(--notus-bg);
+    color: var(--notus-text);
+    line-height: 1.7;
+    font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* ============================================ */
+/* HEADER - Minimalistisk Notus-stil */
+/* ============================================ */
+
+header {
+    background: var(--notus-bg);
+    border-bottom: 1px solid var(--notus-border);
+    padding: var(--space-lg) 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    backdrop-filter: blur(10px);
+    background-color: rgba(255, 255, 255, 0.95);
+}
+
+header .header-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 var(--space-xl);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    color: var(--notus-text);
+}
+
+header p {
+    font-size: 0.875rem;
+    color: var(--notus-text-light);
+    margin-top: var(--space-xs);
+    font-weight: 400;
+}
+
+/* ============================================ */
+/* CONTAINER */
+/* ============================================ */
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: var(--space-2xl) var(--space-xl);
+}
+
+/* ============================================ */
+/* HERO SECTION - Clean Notus-stil */
+/* ============================================ */
+
+.hero-section {
+    text-align: left;
+    margin-bottom: var(--space-3xl);
+    padding-bottom: var(--space-xl);
+    border-bottom: 1px solid var(--notus-border);
+}
+
+.hero-section h2 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin-bottom: var(--space-md);
+    line-height: 1.1;
+    letter-spacing: -0.04em;
+    color: var(--notus-text);
+}
+
+.hero-section .tagline {
+    font-size: 1.125rem;
+    color: var(--notus-text-light);
+    font-weight: 400;
+    line-height: 1.6;
+    max-width: 600px;
+}
+
+/* ============================================ */
+/* DEBATES GRID - Notus card style */
+/* ============================================ */
+
+.debates-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+    gap: var(--space-xl);
+    margin-bottom: var(--space-2xl);
+}
+
+.debate-card {
+    background: var(--notus-bg);
+    border: 1px solid var(--notus-border);
+    border-radius: 8px;
+    overflow: hidden;
+    transition: all 0.2s ease;
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    padding: var(--space-xl);
+}
+
+.debate-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+    border-color: var(--notus-accent);
+}
+
+.debate-card-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.debate-label {
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--notus-accent);
+    margin-bottom: var(--space-md);
+}
+
+.debate-title {
+    font-size: 1.375rem;
+    font-weight: 700;
+    margin-bottom: var(--space-md);
+    line-height: 1.3;
+    letter-spacing: -0.02em;
+    color: var(--notus-text);
+}
+
+.debate-description {
+    color: var(--notus-text-light);
+    font-size: 0.9375rem;
+    margin-bottom: var(--space-lg);
+    line-height: 1.6;
+    flex: 1;
+}
+
+.debate-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: var(--space-md);
+    border-top: 1px solid var(--notus-border);
+    font-size: 0.875rem;
+}
+
+.article-count {
+    font-weight: 600;
+    color: var(--notus-text);
+}
+
+.debate-meta span:last-child {
+    color: var(--notus-accent);
+    font-weight: 500;
+}
+
+/* Featured card (første debatt) */
+.debate-card-large {
+    grid-column: 1 / -1;
+    background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+    border: 2px solid var(--notus-accent);
+    padding: var(--space-2xl);
+}
+
+.debate-card-large .debate-title {
+    font-size: 2rem;
+}
+
+.debate-card-large .debate-description {
+    font-size: 1.125rem;
+}
+
+/* ============================================ */
+/* LOADING & EMPTY STATES */
+/* ============================================ */
+
+.loading {
+    text-align: center;
+    padding: var(--space-3xl);
+    font-size: 1.125rem;
+    color: var(--notus-text-light);
+}
+
+.empty-state {
+    background: var(--notus-surface);
+    border: 1px solid var(--notus-border);
+    border-radius: 8px;
+    padding: var(--space-3xl);
+    text-align: center;
+}
+
+.empty-state h2 {
+    font-size: 1.875rem;
+    margin-bottom: var(--space-md);
+    color: var(--notus-text);
+    font-weight: 700;
+}
+
+.empty-state p {
+    color: var(--notus-text-light);
+    font-size: 1.0625rem;
+    margin-bottom: var(--space-xl);
+    line-height: 1.6;
+}
+
+.cta-button {
+    display: inline-block;
+    padding: var(--space-md) var(--space-xl);
+    background: var(--notus-accent);
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 0.9375rem;
+    transition: all 0.2s ease;
+}
+
+.cta-button:hover {
+    background: var(--notus-accent-hover);
+    transform: translateY(-1px);
+}
+
+/* ============================================ */
+/* FOOTER */
+/* ============================================ */
+
+footer {
+    text-align: center;
+    padding: var(--space-2xl);
+    color: var(--notus-text-light);
+    font-size: 0.875rem;
+    border-top: 1px solid var(--notus-border);
+    background: var(--notus-surface);
+    margin-top: var(--space-3xl);
+}
+
+footer p + p {
+    margin-top: var(--space-sm);
+    opacity: 0.7;
+}
+
+/* ============================================ */
+/* TIMELINE PAGE - Notus reading experience */
+/* ============================================ */
+
+.back-button {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-sm);
+    margin-bottom: var(--space-xl);
+    padding: var(--space-md) var(--space-lg);
+    background: var(--notus-surface);
+    color: var(--notus-text);
+    text-decoration: none;
+    border-radius: 6px;
+    transition: all 0.2s ease;
+    border: 1px solid var(--notus-border);
+    font-weight: 500;
+    font-size: 0.9375rem;
+}
+
+.back-button:hover {
+    background: var(--notus-bg);
+    border-color: var(--notus-accent);
+    transform: translateX(-4px);
+}
+
+.debate-header {
+    background: var(--notus-surface);
+    padding: var(--space-2xl);
+    border-radius: 8px;
+    margin-bottom: var(--space-xl);
+    border-left: 4px solid var(--notus-accent);
+}
+
+.debate-header h2 {
+    font-size: 2rem;
+    margin-bottom: var(--space-md);
+    line-height: 1.2;
+    letter-spacing: -0.03em;
+    font-weight: 800;
+}
+
+.debate-header p {
+    color: var(--notus-text-light);
+    font-size: 1.0625rem;
+    line-height: 1.7;
+}
+
+/* Controls */
+.controls-section {
+    display: flex;
+    gap: var(--space-md);
+    margin-bottom: var(--space-2xl);
+    align-items: flex-end;
+}
+
+.search-section,
+.sort-section,
+.filter-section {
+    background: var(--notus-bg);
+    padding: var(--space-md) var(--space-lg);
+    border-radius: 6px;
+    border: 1px solid var(--notus-border);
+}
+
+.search-section {
+    flex: 2;
+}
+
+.sort-section,
+.filter-section {
+    flex: 1;
+}
+
+.search-box {
+    width: 100%;
+    padding: var(--space-sm) var(--space-md);
+    font-size: 0.9375rem;
+    border: 1px solid var(--notus-border);
+    border-radius: 4px;
+    transition: all 0.2s ease;
+    font-family: inherit;
+}
+
+.search-box:focus {
+    outline: none;
+    border-color: var(--notus-accent);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.sort-section h3,
+.filter-section h3 {
+    font-size: 0.75rem;
+    margin-bottom: var(--space-sm);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--notus-text-light);
+    font-weight: 700;
+}
+
+.sort-buttons,
+.filter-buttons {
+    display: flex;
+    gap: var(--space-sm);
+    flex-wrap: wrap;
+}
+
+.sort-btn,
+.filter-btn {
+    padding: var(--space-sm) var(--space-md);
+    border: 1px solid var(--notus-border);
+    background: var(--notus-bg);
+    color: var(--notus-text);
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.875rem;
+    transition: all 0.2s ease;
+    font-weight: 500;
+}
+
+.sort-btn:hover,
+.filter-btn:hover {
+    border-color: var(--notus-accent);
+    background: var(--notus-surface);
+}
+
+.sort-btn.active,
+.filter-btn.active {
+    background: var(--notus-accent);
+    color: white;
+    border-color: var(--notus-accent);
+}
+
+/* ============================================ */
+/* TIMELINE - Clean vertical design */
+/* ============================================ */
+
+.timeline {
+    position: relative;
+    padding: var(--space-xl) 0;
+}
+
+.timeline-container {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-lg);
+    position: relative;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Vertical line */
+.timeline-container::before {
+    content: '';
+    position: absolute;
+    left: 24px;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: var(--notus-border);
+}
+
+.timeline-item {
+    display: flex;
+    position: relative;
+    padding-left: 64px;
+}
+
+/* Timeline dot */
+.timeline-item::before {
+    content: '';
+    position: absolute;
+    left: 16px;
+    top: 8px;
+    width: 16px;
+    height: 16px;
+    background: var(--notus-bg);
+    border: 3px solid var(--notus-accent);
+    border-radius: 50%;
+    z-index: 10;
+}
+
+/* Source-specific colors */
+.timeline-item[data-source="VG"]::before { border-color: #ff0000; }
+.timeline-item[data-source="NRK"]::before { border-color: #0063b0; }
+.timeline-item[data-source="Aftenposten"]::before { border-color: #1a1a1a; }
+.timeline-item[data-source="Dagbladet"]::before { border-color: #d41b1b; }
+.timeline-item[data-source="Klassekampen"]::before { border-color: #c41e3a; }
+
+/* Article card */
+.article-card {
+    background: var(--notus-bg);
+    padding: var(--space-xl);
+    border-radius: 8px;
+    border: 1px solid var(--notus-border);
+    transition: all 0.2s ease;
+    text-decoration: none;
+    color: inherit;
+    display: block;
+    width: 100%;
+}
+
+.article-card:hover {
+    border-color: var(--notus-accent);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    transform: translateX(4px);
+}
+
+.source-badge {
+    display: inline-block;
+    padding: var(--space-xs) var(--space-md);
+    border-radius: 4px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    margin-bottom: var(--space-md);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.source-vg { background: #ff0000; color: white; }
+.source-aftenposten { background: #1a1a1a; color: white; }
+.source-nrk { background: #0063b0; color: white; }
+.source-dagbladet { background: #d41b1b; color: white; }
+.source-klassekampen { background: #c41e3a; color: white; }
+
+.article-date {
+    color: var(--notus-text-light);
+    font-size: 0.8125rem;
+    margin-bottom: var(--space-sm);
+    font-weight: 500;
+}
+
+.article-title {
+    font-size: 1.25rem;
+    margin-bottom: var(--space-md);
+    font-weight: 700;
+    line-height: 1.3;
+    letter-spacing: -0.02em;
+    color: var(--notus-text);
+}
+
+.article-author {
+    color: var(--notus-text-light);
+    font-size: 0.875rem;
+    margin-bottom: var(--space-md);
+    font-style: italic;
+}
+
+.article-excerpt {
+    color: var(--notus-text-light);
+    line-height: 1.7;
+    font-size: 0.9375rem;
+}
+
+/* Hidden class */
+.hidden {
+    display: none;
+}
+
+/* ============================================ */
+/* RESPONSIVE DESIGN */
+/* ============================================ */
+
+@media (max-width: 1024px) {
+    .debates-grid {
+        grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+    :root {
+        --space-xl: 1.5rem;
+        --space-2xl: 2rem;
+        --space-3xl: 2.5rem;
+    }
+
+    header h1 {
+        font-size: 1.25rem;
+    }
+
+    .hero-section h2 {
+        font-size: 1.875rem;
+    }
+
+    .debates-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .debate-card-large {
+        padding: var(--space-xl);
+    }
+
+    .debate-card-large .debate-title {
+        font-size: 1.5rem;
+    }
+
+    .controls-section {
+        flex-direction: column;
+    }
+
+    .search-section,
+    .sort-section,
+    .filter-section {
+        width: 100%;
+    }
+
+    .timeline-item {
+        padding-left: 48px;
+    }
+
+    .article-card {
+        padding: var(--space-lg);
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: var(--space-lg);
+    }
+
+    .hero-section h2 {
+        font-size: 1.5rem;
+    }
+
+    .debate-title {
+        font-size: 1.125rem;
+    }
+
+    .article-title {
+        font-size: 1.0625rem;
+    }
+}
+
+/* Print styles */
+@media print {
+    header {
+        position: static;
+        border-bottom: 2px solid var(--notus-border);
+    }
+
+    .back-button,
+    .controls-section {
+        display: none;
+    }
+
+    .article-card {
+        break-inside: avoid;
+        box-shadow: none;
+        border: 1px solid var(--notus-border);
+    }
+
+    .timeline-container::before {
+        display: none;
+    }
+
+    .timeline-item::before {
+        display: none;
+    }
+}

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Debatt - Norske Debatter</title>
+    <link rel="stylesheet" href="style-v2.css">
+    <style>
+        @font-face {
+            font-family: 'Desire';
+            src: url('Desire.otf') format('opentype');
+            font-weight: normal;
+            font-style: normal;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1><span class="logo-hele">hele</span><span class="logo-debatten">DEBATTEN</span></h1>
+        </div>
+    </header>
+
+    <div class="container">
+        <a href="index.html" class="back-button">← Tilbake til oversikten</a>
+
+        <!-- Debatt-info -->
+        <div class="debate-header" id="debate-header">
+            <h2 id="debate-title">Laster...</h2>
+            <p id="debate-description">Vennligst vent mens vi henter artiklene.</p>
+        </div>
+
+        <!-- Kontroller (søk, sortering og filtrering) -->
+        <div class="controls-section">
+            <div class="search-section">
+                <input type="text" id="searchInput" class="search-box" placeholder="Søk i artikler...">
+            </div>
+
+            <div class="sort-section">
+                <h3>Sorter</h3>
+                <div class="sort-buttons">
+                    <button class="sort-btn active" data-sort="newest">Nyeste</button>
+                    <button class="sort-btn" data-sort="oldest">Eldste</button>
+                </div>
+            </div>
+
+            <div class="filter-section">
+                <h3>Kilde</h3>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-source="alle">Alle</button>
+                    <button class="filter-btn" data-source="VG">VG</button>
+                    <button class="filter-btn" data-source="Aftenposten">AP</button>
+                    <button class="filter-btn" data-source="NRK">NRK</button>
+                    <button class="filter-btn" data-source="Klassekampen">KK</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Product Timeline -->
+        <div class="timeline">
+            <div class="timeline-container" id="timeline">
+                <!-- Artikler lastes dynamisk her -->
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>Debattartikler samlet fra VG, Aftenposten, NRK, Klassekampen og andre norske medier</p>
+        <p style="margin-top: 0.5rem; opacity: 0.7;">Timeline-design inspirert av Product Timeline • Farger fra Semafor</p>
+    </footer>
+
+    <script src="debate-loader.js"></script>
+</body>
+</html>

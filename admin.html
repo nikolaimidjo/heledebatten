@@ -1,0 +1,844 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin - Kurater Debattartikler</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .admin-container {
+            max-width: 1400px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        .admin-header {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            margin-bottom: 2rem;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .stat-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 2rem;
+            font-weight: bold;
+        }
+
+        .stat-label {
+            opacity: 0.9;
+            margin-top: 0.5rem;
+        }
+
+        .article-list {
+            background: white;
+            border-radius: 10px;
+            padding: 2rem;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .article-item {
+            border-bottom: 1px solid #e0e0e0;
+            padding: 1.5rem 0;
+            display: grid;
+            grid-template-columns: 1fr auto;
+            gap: 1rem;
+            align-items: start;
+        }
+
+        .article-item:last-child {
+            border-bottom: none;
+        }
+
+        .article-info {
+            flex: 1;
+        }
+
+        .article-meta {
+            display: flex;
+            gap: 1rem;
+            align-items: center;
+            margin-bottom: 0.5rem;
+        }
+
+        .article-title {
+            font-size: 1.2rem;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+            color: #333;
+        }
+
+        .article-excerpt {
+            color: #666;
+            margin-bottom: 0.5rem;
+        }
+
+        .article-actions {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .debate-select {
+            padding: 0.5rem;
+            border: 2px solid #667eea;
+            border-radius: 5px;
+            font-size: 0.9rem;
+        }
+
+        .approve-btn, .reject-btn {
+            padding: 0.5rem 1rem;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s;
+        }
+
+        .approve-btn {
+            background: #4caf50;
+            color: white;
+        }
+
+        .approve-btn:hover {
+            background: #45a049;
+        }
+
+        .reject-btn {
+            background: #f44336;
+            color: white;
+        }
+
+        .reject-btn:hover {
+            background: #da190b;
+        }
+
+        .approved {
+            opacity: 0.6;
+            background: #e8f5e9;
+        }
+
+        .rejected {
+            opacity: 0.4;
+            background: #ffebee;
+        }
+
+        .filter-tabs {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .filter-tab {
+            padding: 0.5rem 1.5rem;
+            border: 2px solid #667eea;
+            background: white;
+            color: #667eea;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .filter-tab.active {
+            background: #667eea;
+            color: white;
+        }
+
+        .view-mode-tabs {
+            display: flex;
+            gap: 0.5rem;
+        }
+
+        .view-mode-btn {
+            padding: 0.5rem 1.5rem;
+            border: 2px solid #764ba2;
+            background: white;
+            color: #764ba2;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: all 0.3s;
+            font-size: 0.95rem;
+        }
+
+        .view-mode-btn:hover {
+            background: #764ba2;
+            color: white;
+        }
+
+        .view-mode-btn.active {
+            background: #764ba2;
+            color: white;
+        }
+
+        .debate-group {
+            margin-bottom: 2rem;
+            border: 2px solid #e0e0e0;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .debate-group-header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 1.5rem;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: all 0.2s;
+        }
+
+        .debate-group-header:hover {
+            opacity: 0.9;
+            transform: translateX(5px);
+        }
+
+        .debate-group-info {
+            flex: 1;
+        }
+
+        .debate-group-title {
+            font-size: 1.3rem;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+        }
+
+        .debate-group-stats {
+            display: flex;
+            gap: 1rem;
+            font-size: 0.9rem;
+            opacity: 0.95;
+        }
+
+        .stat-item {
+            background: rgba(255,255,255,0.2);
+            padding: 0.2rem 0.6rem;
+            border-radius: 12px;
+        }
+
+        .debate-group-count {
+            background: rgba(255,255,255,0.3);
+            padding: 0.4rem 1rem;
+            border-radius: 20px;
+            font-weight: bold;
+            white-space: nowrap;
+        }
+
+        .debate-group-content {
+            padding: 1rem;
+            background: #f9f9f9;
+        }
+
+        .debate-group-content.collapsed {
+            display: none;
+        }
+
+        .no-debate-group {
+            opacity: 0.7;
+        }
+
+        .status-badge {
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: bold;
+        }
+
+        .status-approved {
+            background: #4caf50;
+            color: white;
+        }
+
+        .status-pending {
+            background: #ff9800;
+            color: white;
+        }
+
+        .status-rejected {
+            background: #f44336;
+            color: white;
+        }
+
+        .debate-cluster {
+            background: white;
+            border: 2px solid #e0e0e0;
+            border-radius: 10px;
+            margin-bottom: 1.5rem;
+            overflow: hidden;
+            transition: all 0.2s;
+        }
+
+        .debate-cluster:hover {
+            border-color: #667eea;
+            box-shadow: 0 4px 10px rgba(102, 126, 234, 0.15);
+        }
+
+        .pending-debate {
+            border: 2px solid #ff9800;
+            background: #fffaf0;
+        }
+
+        .pending-debate:hover {
+            border-color: #f57c00;
+            box-shadow: 0 4px 10px rgba(255, 152, 0, 0.2);
+        }
+
+        .pending-debate .debate-cluster-header {
+            background: linear-gradient(135deg, #fff8e1 0%, #fff3e0 100%);
+        }
+
+        .pending-debate .debate-cluster-header:hover {
+            background: linear-gradient(135deg, #fff3cc 0%, #ffe0b2 100%);
+        }
+
+        .debate-cluster-header {
+            padding: 1.5rem;
+            cursor: pointer;
+            background: linear-gradient(135deg, #f5f7ff 0%, #f8f9ff 100%);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: background 0.2s;
+        }
+
+        .debate-cluster-header:hover {
+            background: linear-gradient(135deg, #eef1ff 0%, #f2f4ff 100%);
+        }
+
+        .debate-cluster-info {
+            flex: 1;
+        }
+
+        .debate-cluster-title {
+            font-size: 1.3rem;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 0.5rem;
+        }
+
+        .debate-cluster-meta {
+            display: flex;
+            gap: 1rem;
+            align-items: center;
+            font-size: 0.9rem;
+            color: #666;
+        }
+
+        .debate-theme-tag {
+            background: #667eea;
+            color: white;
+            padding: 0.3rem 0.8rem;
+            border-radius: 15px;
+            font-size: 0.85rem;
+        }
+
+        .debate-article-count {
+            background: rgba(102, 126, 234, 0.1);
+            color: #667eea;
+            padding: 0.3rem 0.8rem;
+            border-radius: 15px;
+            font-weight: bold;
+        }
+
+        .expand-icon {
+            font-size: 1.5rem;
+            color: #667eea;
+            transition: transform 0.3s;
+        }
+
+        .debate-cluster.expanded .expand-icon {
+            transform: rotate(180deg);
+        }
+
+        .debate-cluster-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+
+        .debate-cluster.expanded .debate-cluster-content {
+            max-height: 3000px;
+        }
+
+        .debate-cluster-inner {
+            padding: 1.5rem;
+            border-top: 1px solid #e0e0e0;
+            background: #fafbff;
+        }
+
+        .debate-description {
+            color: #555;
+            margin-bottom: 1rem;
+            line-height: 1.6;
+        }
+
+        .debate-summary {
+            color: #666;
+            font-size: 0.95rem;
+            margin-bottom: 1.5rem;
+            padding: 1rem;
+            background: white;
+            border-left: 3px solid #667eea;
+            border-radius: 5px;
+        }
+
+        .debate-articles {
+            margin-bottom: 1.5rem;
+        }
+
+        .debate-articles-title {
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 1rem;
+            font-size: 1.1rem;
+        }
+
+        .debate-article-item {
+            background: white;
+            padding: 1rem;
+            margin-bottom: 0.5rem;
+            border-radius: 5px;
+            border-left: 3px solid #e0e0e0;
+            transition: all 0.2s;
+        }
+
+        .debate-article-item:hover {
+            border-left-color: #667eea;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+
+        .debate-article-title {
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 0.3rem;
+        }
+
+        .debate-article-meta {
+            display: flex;
+            gap: 1rem;
+            font-size: 0.85rem;
+            color: #999;
+        }
+
+        .debate-article-link {
+            color: #667eea;
+            text-decoration: none;
+            font-size: 0.85rem;
+            margin-top: 0.3rem;
+            display: inline-block;
+        }
+
+        .debate-article-link:hover {
+            text-decoration: underline;
+        }
+
+        .debate-actions {
+            display: flex;
+            gap: 0.75rem;
+            padding-top: 1rem;
+            border-top: 1px solid #e0e0e0;
+        }
+
+        .publish-btn {
+            background: linear-gradient(135deg, #4caf50 0%, #45a049 100%);
+            color: white;
+            border: none;
+            padding: 0.75rem 1.5rem;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 0.95rem;
+            transition: all 0.2s;
+            flex: 1;
+        }
+
+        .publish-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 10px rgba(76, 175, 80, 0.3);
+        }
+
+        .publish-btn:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        .publish-btn.published {
+            background: linear-gradient(135deg, #999 0%, #888 100%);
+        }
+
+        .unpublish-btn {
+            background: linear-gradient(135deg, #ff9800 0%, #f57c00 100%);
+            color: white;
+            border: none;
+            padding: 0.75rem 1.5rem;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 0.95rem;
+            transition: all 0.2s;
+            flex: 1;
+        }
+
+        .unpublish-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 10px rgba(255, 152, 0, 0.3);
+        }
+
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.5);
+            z-index: 1000;
+            overflow-y: auto;
+        }
+
+        .modal.show {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+        }
+
+        .modal-content {
+            background: white;
+            border-radius: 15px;
+            padding: 2rem;
+            max-width: 600px;
+            width: 100%;
+            max-height: 90vh;
+            overflow-y: auto;
+        }
+
+        .modal-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1.5rem;
+            padding-bottom: 1rem;
+            border-bottom: 2px solid #e0e0e0;
+        }
+
+        .modal-title {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #333;
+        }
+
+        .close-modal {
+            background: none;
+            border: none;
+            font-size: 2rem;
+            cursor: pointer;
+            color: #999;
+            padding: 0;
+            width: 30px;
+            height: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .close-modal:hover {
+            color: #333;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+            color: #333;
+        }
+
+        .form-input, .form-textarea {
+            width: 100%;
+            padding: 0.8rem;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-family: inherit;
+        }
+
+        .form-input:focus, .form-textarea:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+
+        .form-textarea {
+            min-height: 100px;
+            resize: vertical;
+        }
+
+        .form-help {
+            font-size: 0.85rem;
+            color: #666;
+            margin-top: 0.3rem;
+        }
+
+        .submit-btn {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 1rem 2rem;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 1rem;
+            width: 100%;
+            transition: all 0.2s;
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 10px rgba(102, 126, 234, 0.3);
+        }
+
+        .submit-btn:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        .tab-content {
+            animation: fadeIn 0.3s;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+
+        .article-list-item {
+            background: white;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            padding: 1.2rem;
+            margin-bottom: 0.75rem;
+            transition: all 0.2s;
+        }
+
+        .article-list-item:hover {
+            border-color: #667eea;
+            box-shadow: 0 2px 8px rgba(102, 126, 234, 0.1);
+        }
+
+        .article-list-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: start;
+            gap: 1rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .article-list-title {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: #333;
+            flex: 1;
+        }
+
+        .article-list-title a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .article-list-title a:hover {
+            color: #667eea;
+        }
+
+        .article-list-meta {
+            display: flex;
+            gap: 1rem;
+            font-size: 0.9rem;
+            color: #666;
+            align-items: center;
+        }
+
+        .article-source {
+            font-weight: 600;
+            color: #667eea;
+        }
+
+        .article-date {
+            color: #999;
+        }
+
+        .article-debate-status {
+            padding: 0.3rem 0.8rem;
+            border-radius: 15px;
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+
+        .in-debate {
+            background: #e8f5e9;
+            color: #4caf50;
+        }
+
+        .not-in-debate {
+            background: #f5f5f5;
+            color: #999;
+        }
+
+        @media (max-width: 768px) {
+            .modal-content {
+                margin: 1rem;
+            }
+
+            .article-list-header {
+                flex-direction: column;
+            }
+
+            .admin-header > div:first-child {
+                flex-direction: column;
+                gap: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🔧 Admin Panel</h1>
+        <p>Kurater debattartikler</p>
+    </header>
+
+    <div class="admin-container">
+        <div style="display: flex; gap: 1rem; margin-bottom: 1rem;">
+            <a href="index.html" class="back-button">← Tilbake til forsiden</a>
+            <a href="admin-review.html" class="back-button" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                📋 Godkjenn debatter <span id="review-pending-badge" style="background: rgba(255,255,255,0.3); padding: 0.2rem 0.6rem; border-radius: 12px; margin-left: 0.5rem;">0</span>
+            </a>
+        </div>
+
+        <!-- Pipeline Report Section -->
+        <div id="pipeline-report" class="admin-header" style="border: 2px solid #667eea; margin-top: 2rem;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+                <h2 style="color: #667eea;">📊 Siste Pipeline-kjøring</h2>
+                <span id="pipeline-status" style="padding: 0.5rem 1rem; border-radius: 20px; font-weight: bold; background: #e0e0e0; color: #666;">
+                    Laster...
+                </span>
+            </div>
+
+            <div id="pipeline-content">
+                <p style="color: #999;">Henter statistikk...</p>
+            </div>
+        </div>
+
+        <!-- Tab Navigation -->
+        <div class="admin-header">
+            <div class="filter-tabs">
+                <div class="filter-tab active" data-tab="pending" onclick="switchTab('pending')">
+                    📋 Ventende debatter <span id="pending-count" style="background: rgba(255,152,0,0.2); padding: 0.2rem 0.6rem; border-radius: 12px; margin-left: 0.5rem;">0</span>
+                </div>
+                <div class="filter-tab" data-tab="debates" onclick="switchTab('debates')">
+                    💬 Alle debatter <span id="debates-count" style="background: rgba(102,126,234,0.2); padding: 0.2rem 0.6rem; border-radius: 12px; margin-left: 0.5rem;">0</span>
+                </div>
+                <div class="filter-tab" data-tab="articles" onclick="switchTab('articles')">
+                    📰 Artikler <span id="articles-count" style="background: rgba(102,126,234,0.2); padding: 0.2rem 0.6rem; border-radius: 12px; margin-left: 0.5rem;">0</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tab: Pending Debates -->
+        <div id="tab-pending" class="tab-content">
+            <div class="admin-header" style="border: 2px solid #ff9800;">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+                    <h2 style="color: #ff9800;">⏳ Debatter som venter på godkjenning</h2>
+                    <span style="background: #ff9800; color: white; padding: 0.5rem 1rem; border-radius: 20px; font-weight: bold;">
+                        Fra automatisk pipeline
+                    </span>
+                </div>
+                <p style="color: #666; margin-bottom: 1rem;">
+                    Disse debattene er funnet automatisk av Claude AI og venter på din godkjenning før de publiseres på forsiden.
+                </p>
+
+                <div id="pending-debates-container">
+                    <p>Laster pending debatter...</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tab: All Debates -->
+        <div id="tab-debates" class="tab-content" style="display: none;">
+            <div class="admin-header">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+                    <h2>💬 Alle debatter</h2>
+                    <div style="display: flex; gap: 0.5rem;">
+                        <button class="filter-tab" style="padding: 0.4rem 1rem; font-size: 0.9rem;" data-status="all" onclick="filterDebates('all')">
+                            Alle
+                        </button>
+                        <button class="filter-tab active" style="padding: 0.4rem 1rem; font-size: 0.9rem;" data-status="active" onclick="filterDebates('active')">
+                            Aktive
+                        </button>
+                        <button class="filter-tab" style="padding: 0.4rem 1rem; font-size: 0.9rem;" data-status="pending" onclick="filterDebates('pending')">
+                            Pending
+                        </button>
+                        <button class="filter-tab" style="padding: 0.4rem 1rem; font-size: 0.9rem;" data-status="archived" onclick="filterDebates('archived')">
+                            Arkiverte
+                        </button>
+                    </div>
+                </div>
+
+                <div id="all-debates-container">
+                    <p>Laster debatter...</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tab: Articles -->
+        <div id="tab-articles" class="tab-content" style="display: none;">
+            <div class="admin-header">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+                    <h2>📰 Alle artikler</h2>
+                    <div style="display: flex; gap: 0.5rem; align-items: center;">
+                        <input type="text" id="article-search" placeholder="Søk etter tittel..."
+                            style="padding: 0.5rem; border: 2px solid #e0e0e0; border-radius: 5px; width: 250px;">
+                        <select id="source-filter" onchange="filterArticles()"
+                            style="padding: 0.5rem; border: 2px solid #e0e0e0; border-radius: 5px;">
+                            <option value="all">Alle kilder</option>
+                        </select>
+                        <select id="debate-filter" onchange="filterArticles()"
+                            style="padding: 0.5rem; border: 2px solid #e0e0e0; border-radius: 5px;">
+                            <option value="all">Alle artikler</option>
+                            <option value="in-debate">I debatt</option>
+                            <option value="not-in-debate">Ikke i debatt</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div id="articles-container">
+                    <p>Laster artikler...</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="admin.js"></script>
+</body>
+</html>

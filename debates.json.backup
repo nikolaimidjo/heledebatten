@@ -1,0 +1,316 @@
+{
+  "debates": [
+    {
+      "id": "tradwives-og-husmorhaeren-1761162272483",
+      "slug": "tradwives-og-husmorhaeren",
+      "title": "Tradwives og husmorhæren",
+      "description": "Debatt om tradisjonelle kjønnsroller og hjemmeværende kvinner",
+      "summary": "4 artikler diskuterer Kjønnsroller og feminisme",
+      "keywords": [],
+      "tags": [
+        "Kjønnsroller og feminisme"
+      ],
+      "triggerArticle": null,
+      "articles": [
+        {
+          "title": "Husmorsoldatene marsjerer",
+          "url": "https://www.nrk.no/ytring/husmorsoldatene-marsjerer-1.17589974",
+          "source": "NRK Ytring",
+          "date": "2025-10-22T19:35:54.831Z"
+        },
+        {
+          "title": "Prisen for å velje annleis",
+          "url": "https://www.nrk.no/ytring/prisen-for-a-velje-annleis-1.17592172",
+          "source": "NRK Ytring",
+          "date": "2025-10-22T19:35:54.831Z"
+        },
+        {
+          "title": "Vi liker ikke det vi ser",
+          "url": "https://www.nrk.no/ytring/vi-liker-ikke-det-vi-ser-1.17592018",
+          "source": "NRK Ytring",
+          "date": "2025-10-22T19:35:54.831Z"
+        },
+        {
+          "title": "Provoserende husmødre",
+          "url": "https://www.nrk.no/ytring/provoserende-husmodre-1.17589987",
+          "source": "NRK Ytring",
+          "date": "2025-10-22T19:35:54.831Z"
+        }
+      ],
+      "eventContext": "Linn Therese Solheim lanserte 'Husmorhæren', en nettbasert gruppe for kvinner som ønsker å være hjemmeværende",
+      "eventDate": "2025-10-22",
+      "createdAt": "2025-10-22T19:44:32.483Z",
+      "createdBy": "admin",
+      "status": "active",
+      "stats": {
+        "articleCount": 4,
+        "sources": [
+          "NRK Ytring"
+        ],
+        "firstArticle": "2025-10-22T19:35:54.831Z",
+        "lastArticle": "2025-10-22T19:35:54.831Z"
+      }
+    },
+    {
+      "id": "aps-budsjettbloff-1761162277133",
+      "slug": "aps-budsjettbloff",
+      "title": "APs budsjettbløff",
+      "description": "Skandale rundt Arbeiderpartiets brutte valgløfter",
+      "summary": "4 artikler diskuterer Politisk troverdighet",
+      "keywords": [],
+      "tags": [
+        "Politisk troverdighet"
+      ],
+      "triggerArticle": null,
+      "articles": [
+        {
+          "title": "Støres svindyre tabbe",
+          "url": "https://www.vg.no/nyheter/i/Av4LkM/vg-kommentar-naa-maa-vi-likevel-betale-for-gratis-ferge",
+          "source": "VG",
+          "date": "2025-10-22T19:35:54.663Z"
+        },
+        {
+          "title": "Klart de måtte legge seg flate",
+          "url": "https://www.vg.no/nyheter/i/KMOdeM/klart-de-maatte-legge-seg-flate",
+          "source": "VG",
+          "date": "2025-10-22T19:35:54.663Z"
+        },
+        {
+          "title": "Ubegripelig selvskading",
+          "url": "https://www.nrk.no/ytring/ubegripelig-selvskading-1.17619257",
+          "source": "NRK Ytring",
+          "date": "2025-10-20T12:44:27.000Z"
+        },
+        {
+          "title": "Nå vil alle ta oppgjør med sløsinga",
+          "url": "https://www.nrk.no/ytring/na-vil-alle-ta-oppgjor-med-slosinga-1.17613038",
+          "source": "NRK Ytring",
+          "date": "2025-10-15T15:03:11.000Z"
+        }
+      ],
+      "eventContext": "AP la frem statsbudsjett med kutt i gratis ferge og studielån, stikk i strid med valgløfter",
+      "eventDate": "2025-10-15",
+      "createdAt": "2025-10-22T19:44:37.133Z",
+      "createdBy": "admin",
+      "status": "active",
+      "stats": {
+        "articleCount": 4,
+        "sources": [
+          "VG",
+          "NRK Ytring"
+        ],
+        "firstArticle": "2025-10-15T15:03:11.000Z",
+        "lastArticle": "2025-10-22T19:35:54.663Z"
+      }
+    },
+    {
+      "id": "hoyres-ledervalg-2025-1761756792812",
+      "slug": "hoyres-ledervalg-2025",
+      "title": "Høyres ledervalg 2025",
+      "description": "Intern maktkamp om partiledervervet",
+      "summary": "2 artikler diskuterer Politisk ledelse",
+      "keywords": [],
+      "tags": [
+        "Politisk ledelse"
+      ],
+      "triggerArticle": null,
+      "articles": [
+        {
+          "title": "Tenk om hun sier nei",
+          "url": "https://www.vg.no/nyheter/i/o3dbdK/tenk-om-hun-sier-nei",
+          "source": "VG",
+          "date": "2025-10-29T16:52:22.606Z",
+          "author": "VG Meninger"
+        },
+        {
+          "title": "Lorry",
+          "url": "https://klassekampen.no/artikkel/2025-10-29/lorry",
+          "source": "Klassekampen",
+          "date": "2025-10-29T06:26:18.018Z",
+          "author": "Jo Røed Skårderud"
+        },
+        {
+          "title": "Tenk om hun sier nei",
+          "url": "https://www.vg.no/nyheter/i/o3dbdK/tenk-om-hun-sier-nei",
+          "source": "VG",
+          "date": "2025-10-29T16:52:22.606Z",
+          "author": "VG Meninger"
+        },
+        {
+          "title": "Lorry",
+          "url": "https://klassekampen.no/artikkel/2025-10-29/lorry",
+          "source": "Klassekampen",
+          "date": "2025-10-29T06:26:18.018Z",
+          "author": "Jo Røed Skårderud"
+        }
+      ],
+      "eventContext": "Flere kandidater stiller til valg som ny Høyre-leder",
+      "eventDate": "2025-10-29",
+      "createdAt": "2025-10-29T16:53:12.812Z",
+      "createdBy": "auto-pipeline",
+      "status": "active",
+      "stats": {
+        "articleCount": 4,
+        "sources": [
+          "VG",
+          "Klassekampen"
+        ],
+        "firstArticle": "2025-10-29T06:26:18.018Z",
+        "lastArticle": "2025-10-29T16:52:22.606Z"
+      },
+      "updatedAt": "2025-10-29T16:55:23.952Z"
+    },
+    {
+      "id": "krfu-leder-om-abort-etter-voldtekt-1761757015312",
+      "slug": "krfu-leder-om-abort-etter-voldtekt",
+      "title": "KrFU-leder om abort etter voldtekt",
+      "description": "Kontrovers rundt KrFU-leders utsagn om abort ved voldtekt",
+      "summary": "6 artikler diskuterer Abort og kvinners rettigheter",
+      "keywords": [],
+      "tags": [
+        "Abort og kvinners rettigheter"
+      ],
+      "triggerArticle": null,
+      "articles": [
+        {
+          "title": "KrFU-lederen er ikke valgt av TikTok",
+          "url": "https://www.vg.no/nyheter/i/bm3vdd/krfu-lederen-er-ikke-valgt-av-tiktok",
+          "source": "VG",
+          "date": "2025-10-29T16:52:22.606Z",
+          "author": "VG Meninger"
+        },
+        {
+          "title": "Uenig om abort? Ekstrem!",
+          "url": "https://www.vg.no/nyheter/i/JbKg68/uenig-om-abort-ekstrem",
+          "source": "VG",
+          "date": "2025-10-28T20:06:24.412Z",
+          "author": "VG Meninger"
+        },
+        {
+          "title": "Et sjokkerende - og helt lovlig - utsagn",
+          "url": "https://www.vg.no/nyheter/i/63p0o8/krfu-leder-sjokkerer-om-abort",
+          "source": "VG",
+          "date": "2025-10-28T20:06:24.412Z",
+          "author": "VG Meninger"
+        },
+        {
+          "title": "Handmaid’s Tale burde skremme, ikke inspirere",
+          "url": "https://www.vg.no/nyheter/i/PpWBmR/omar-svendsen-yagci-krfu-lederens-uttalelser-er-en-haan-mot-alle-kvinner-som-har-opplevd-voldtekt",
+          "source": "VG",
+          "date": "2025-10-28T20:06:24.412Z",
+          "author": "VG Meninger"
+        },
+        {
+          "title": "«Jeg er resultatet av et overgrep»",
+          "url": "https://www.nrk.no/buskerud/politiker-i-abortdebatten_-_jeg-er-resultatet-av-et-overgrep_-1.17629813",
+          "source": "NRK",
+          "date": "Tue, 28 Oct 2025 16:26:46 GMT",
+          "author": "Eivind Bulie"
+        },
+        {
+          "title": "Uhyrlig standpunkt, grei avklaring",
+          "url": "https://www.dagbladet.no/meninger/uhyrlig-standpunkt-grei-avklaring/83779108",
+          "source": "Dagbladet",
+          "date": "2025-10-29T17:09:56.524Z",
+          "author": "Dagbladet Meninger"
+        },
+        {
+          "title": "- Hvorfor i all verden skal hun trekke seg?",
+          "url": "https://www.dagbladet.no/meninger/hvorfor-i-all-verden-skal-hun-trekke-seg/83791734",
+          "source": "Dagbladet",
+          "date": "2025-11-02T08:23:08.830Z",
+          "author": "Dagbladet Meninger"
+        },
+        {
+          "title": "Et sunt raseri",
+          "url": "https://www.vg.no/nyheter/i/alXMxO/shazia-majid-om-ingrid-olina-hovland-og-utalelsene-om-abort-etter-voldtekt",
+          "source": "VG",
+          "date": "2025-11-02T08:22:53.009Z",
+          "author": "VG Meninger"
+        },
+        {
+          "title": "Ytringsfriheten er ikke et skjold mot kritikk",
+          "url": "https://www.vg.no/nyheter/i/W09E0Q/ytringsfriheten-er-ikke-et-skjold-mot-kritikk",
+          "source": "VG",
+          "date": "2025-11-02T08:22:53.009Z",
+          "author": "VG Meninger"
+        }
+      ],
+      "eventContext": "KrFU-leder Ingrid Olina Hovland uttalte i podkast at kvinner bør bære frem barn etter voldtekt",
+      "eventDate": "2025-10-28",
+      "createdAt": "2025-10-29T16:56:55.312Z",
+      "createdBy": "auto-pipeline",
+      "status": "active",
+      "stats": {
+        "articleCount": 9,
+        "sources": [
+          "VG",
+          "NRK",
+          "Dagbladet"
+        ],
+        "firstArticle": "Tue, 28 Oct 2025 16:26:46 GMT",
+        "lastArticle": "2025-11-02T08:23:08.830Z"
+      },
+      "approvedAt": "2025-10-29T16:59:57.355Z",
+      "approvedBy": "admin",
+      "updatedAt": "2025-11-02T08:28:54.467Z"
+    },
+    {
+      "id": "prins-andrew-mister-kongelig-status-1762072134467",
+      "slug": "prins-andrew-mister-kongelig-status",
+      "title": "Prins Andrew mister kongelig status",
+      "description": "Kong Charles' avgjørelse om å frata Andrew prinsetittelen",
+      "summary": "4 artikler diskuterer Kongelig skandale",
+      "keywords": [],
+      "tags": [
+        "Kongelig skandale"
+      ],
+      "triggerArticle": null,
+      "articles": [
+        {
+          "title": "Andrew er støtt ut i kulden",
+          "url": "https://www.nrk.no/ytring/andrew-er-stott-ut-i-kulden-1.17634349",
+          "source": "NRK",
+          "date": "2025-11-02T08:22:56.161Z",
+          "author": "NRK Ytring"
+        },
+        {
+          "title": "Andrew er støtt ut i kulden",
+          "url": "https://www.nrk.no/ytring/andrew-er-stott-ut-i-kulden-1.17634349",
+          "source": "NRK",
+          "date": "2025-11-02T08:22:56.161Z",
+          "author": "NRK Ytring"
+        },
+        {
+          "title": "Ydmykelsen er total",
+          "url": "https://www.vg.no/nyheter/i/8q32lE/prins-andrew-mistet-tittelen-sin-en-ydmykelse",
+          "source": "VG",
+          "date": "2025-11-02T08:22:53.009Z",
+          "author": "VG Meninger"
+        },
+        {
+          "title": "Må stilles til ansvar",
+          "url": "https://www.dagbladet.no/meninger/ma-stilles-til-ansvar/83762481",
+          "source": "Dagbladet",
+          "date": "2025-10-29T17:09:56.524Z",
+          "author": "Dagbladet Meninger"
+        }
+      ],
+      "eventContext": "Kong Charles fjerner broren Andrew fra kongelig status på grunn av Epstein-skandalen",
+      "eventDate": "2025-11-02",
+      "createdAt": "2025-11-02T08:28:54.467Z",
+      "createdBy": "auto-pipeline",
+      "status": "pending",
+      "stats": {
+        "articleCount": 4,
+        "sources": [
+          "NRK",
+          "VG",
+          "Dagbladet"
+        ],
+        "firstArticle": "2025-10-29T17:09:56.524Z",
+        "lastArticle": "2025-11-02T08:22:56.161Z"
+      }
+    }
+  ]
+}

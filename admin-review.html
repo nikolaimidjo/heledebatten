@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Debatt Review - Admin</title>
+    <link rel="stylesheet" href="style-designbrief.css">
+    <link rel="stylesheet" href="debate-editor-modal.css">
+    <style>
+        .review-container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .tabs {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 32px;
+            border-bottom: 2px solid #e5e7eb;
+        }
+
+        .tab {
+            padding: 12px 24px;
+            background: none;
+            border: none;
+            font-size: 16px;
+            font-weight: 500;
+            color: #6b7280;
+            cursor: pointer;
+            border-bottom: 3px solid transparent;
+            margin-bottom: -2px;
+            transition: all 0.2s;
+        }
+
+        .tab:hover {
+            color: #111827;
+        }
+
+        .tab.active {
+            color: #111827;
+            border-bottom-color: #2563eb;
+        }
+
+        .tab .count {
+            display: inline-block;
+            margin-left: 8px;
+            padding: 2px 8px;
+            font-size: 14px;
+            background: #f3f4f6;
+            border-radius: 12px;
+            color: #6b7280;
+        }
+
+        .tab.active .count {
+            background: #dbeafe;
+            color: #2563eb;
+        }
+
+        .debate-card {
+            background: white;
+            border: 1px solid #e5e7eb;
+            border-radius: 8px;
+            padding: 24px;
+            margin-bottom: 16px;
+            transition: box-shadow 0.2s;
+            position: relative;
+            overflow: visible;
+        }
+
+        .debate-card:hover {
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+
+        .debate-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: start;
+            margin-bottom: 16px;
+        }
+
+        .debate-title {
+            font-size: 20px;
+            font-weight: 600;
+            color: #111827;
+            margin: 0 0 8px 0;
+        }
+
+        .debate-meta {
+            display: flex;
+            gap: 16px;
+            font-size: 14px;
+            color: #6b7280;
+            margin-bottom: 16px;
+        }
+
+        .debate-meta span {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .confidence-badge {
+            display: inline-block;
+            padding: 4px 12px;
+            border-radius: 12px;
+            font-size: 13px;
+            font-weight: 500;
+        }
+
+        .confidence-high {
+            background: #dcfce7;
+            color: #166534;
+        }
+
+        .confidence-medium {
+            background: #fef3c7;
+            color: #92400e;
+        }
+
+        .confidence-low {
+            background: #fee2e2;
+            color: #991b1b;
+        }
+
+        .event-context {
+            background: #f9fafb;
+            padding: 12px;
+            border-radius: 6px;
+            margin: 16px 0;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        .event-context strong {
+            color: #374151;
+        }
+
+        .articles-preview {
+            margin: 16px 0;
+        }
+
+        .articles-preview h4 {
+            font-size: 14px;
+            font-weight: 600;
+            color: #374151;
+            margin: 0 0 8px 0;
+        }
+
+        .article-item {
+            font-size: 14px;
+            color: #6b7280;
+            padding: 6px 0;
+            padding-left: 16px;
+            position: relative;
+        }
+
+        .article-item::before {
+            content: "•";
+            position: absolute;
+            left: 4px;
+            color: #9ca3af;
+        }
+
+        .article-source {
+            color: #2563eb;
+            font-weight: 500;
+        }
+
+        .article-item a {
+            transition: color 0.15s;
+        }
+
+        .article-item a:hover {
+            color: #2563eb !important;
+            text-decoration: underline !important;
+        }
+
+        .actions {
+            display: flex;
+            gap: 12px;
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 1px solid #e5e7eb;
+        }
+
+        .btn {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 6px;
+            font-size: 14px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.2s;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .btn-approve {
+            background: #10b981;
+            color: white;
+        }
+
+        .btn-approve:hover {
+            background: #059669;
+        }
+
+        .btn-simple-reject {
+            background: #9ca3af;
+            color: white;
+        }
+
+        .btn-simple-reject:hover {
+            background: #6b7280;
+        }
+
+        .btn-reject {
+            background: #ef4444;
+            color: white;
+            position: relative;
+        }
+
+        .btn-reject:hover {
+            background: #dc2626;
+        }
+
+        .btn-secondary {
+            background: #f3f4f6;
+            color: #374151;
+        }
+
+        .btn-secondary:hover {
+            background: #e5e7eb;
+        }
+
+        .reject-dropdown {
+            position: absolute;
+            bottom: 100%;
+            left: 0;
+            margin-bottom: 4px;
+            background: white;
+            border: 1px solid #e5e7eb;
+            border-radius: 6px;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+            min-width: 240px;
+            display: none;
+            z-index: 1000;
+        }
+
+        .reject-dropdown.show {
+            display: block;
+        }
+
+        .reject-option {
+            padding: 10px 16px;
+            cursor: pointer;
+            font-size: 14px;
+            color: #374151;
+            transition: background 0.15s;
+        }
+
+        .reject-option:first-child {
+            border-radius: 6px 6px 0 0;
+        }
+
+        .reject-option:last-child {
+            border-radius: 0 0 6px 6px;
+        }
+
+        .reject-option:hover {
+            background: #f9fafb;
+        }
+
+        .empty-state {
+            text-align: center;
+            padding: 60px 20px;
+            color: #6b7280;
+        }
+
+        .empty-state h3 {
+            font-size: 18px;
+            margin: 0 0 8px 0;
+            color: #374151;
+        }
+
+        .loading {
+            text-align: center;
+            padding: 60px 20px;
+            color: #6b7280;
+        }
+
+        .rejection-reason {
+            display: inline-block;
+            padding: 4px 12px;
+            background: #fee2e2;
+            color: #991b1b;
+            border-radius: 12px;
+            font-size: 13px;
+            font-weight: 500;
+            margin-left: 12px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1><span class="logo-hele">hele</span><span class="logo-debatten">DEBATTEN</span></h1>
+        <nav style="margin-top: 16px;">
+            <a href="/" style="color: #6b7280; text-decoration: none; font-size: 14px; margin-right: 20px;">← Tilbake til forsiden</a>
+        </nav>
+    </header>
+
+    <div class="review-container">
+        <h2 style="font-size: 28px; margin-bottom: 32px;">Debatt Review</h2>
+
+        <div class="tabs">
+            <button class="tab active" data-tab="pending">
+                Venter på godkjenning
+                <span class="count" id="pending-count">0</span>
+            </button>
+            <button class="tab" data-tab="approved">
+                Godkjent
+                <span class="count" id="approved-count">0</span>
+            </button>
+            <button class="tab" data-tab="rejected">
+                Avvist
+                <span class="count" id="rejected-count">0</span>
+            </button>
+        </div>
+
+        <div id="pending-view" class="view-container active">
+            <div class="loading">Laster debatter...</div>
+        </div>
+
+        <div id="approved-view" class="view-container" style="display: none;">
+            <div class="loading">Laster debatter...</div>
+        </div>
+
+        <div id="rejected-view" class="view-container" style="display: none;">
+            <div class="loading">Laster debatter...</div>
+        </div>
+    </div>
+
+    <script src="debate-editor-modal.js"></script>
+    <script src="admin-review.js"></script>
+</body>
+</html>
